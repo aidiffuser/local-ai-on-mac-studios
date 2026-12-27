@@ -1,0 +1,273 @@
+run,machine,build,version,how,kind,question,drawn,chats_at_once,prompt_tokens,tokens,ended,same_words
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-1,greedy,1,17,1,length,yes
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-2,sampled,1,17,2,length,yes
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-3,greedy,1,17,3,length,yes
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-4,sampled,1,17,4,length,yes
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-5,greedy,1,17,5,length,yes
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-6,sampled,1,17,6,length,yes
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-7,greedy,1,17,7,length,yes
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-8,sampled,1,17,8,length,yes
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-9,greedy,1,17,9,length,yes
+m5-third-words,M5 Ultra,release,third,alone,token limit,limit-33,greedy,1,17,33,length,yes
+m5-third-words,M5 Ultra,release,third,alone,stop string,stop-0,sampled,1,11,80,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,stop string,after-stop-0,sampled,1,14,118,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,stop string,stop-1,greedy,1,22,1,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,stop string,after-stop-1,sampled,1,14,160,length,yes
+m5-third-words,M5 Ultra,release,third,alone,stop string,stop-2,sampled,1,19,13,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,stop string,after-stop-2,sampled,1,14,160,length,yes
+m5-third-words,M5 Ultra,release,third,alone,stop string,stop-3,greedy,1,20,27,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,stop string,after-stop-3,sampled,1,14,160,length,yes
+m5-third-words,M5 Ultra,release,third,alone,tool call,tools-read,sampled,1,,,tool call,yes
+m5-third-words,M5 Ultra,release,third,alone,tool call,tools-write,sampled,1,,,tool call,yes
+m5-third-words,M5 Ultra,release,third,alone,tool call,tools-command,greedy,1,,,tool call,yes
+m5-third-words,M5 Ultra,release,third,alone,tool call,tools-answer,sampled,1,,,tool call,yes
+m5-third-words,M5 Ultra,release,third,alone,picture,picture-chart-g,greedy,1,235,19,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,picture,picture-chart-t,sampled,1,261,804,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,picture,picture-two,sampled,1,410,245,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,picture,picture-later,sampled,1,264,250,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,four turns,turns-601-1,sampled,1,27,614,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,four turns,turns-601-2,sampled,1,656,900,length,yes
+m5-third-words,M5 Ultra,release,third,alone,four turns,turns-601-3,sampled,1,1567,900,length,yes
+m5-third-words,M5 Ultra,release,third,alone,four turns,turns-601-4,sampled,1,2479,236,stop,yes
+m5-third-words,M5 Ultra,release,third,alone,four turns,turns-602-1,sampled,1,45,900,length,yes
+m5-third-words,M5 Ultra,release,third,alone,four turns,turns-602-2,sampled,1,58,900,length,yes
+m5-third-words,M5 Ultra,release,third,alone,four turns,turns-602-3,sampled,1,69,900,length,yes
+m5-third-words,M5 Ultra,release,third,alone,four turns,turns-602-4,sampled,1,90,900,length,yes
+m5-third-words,M5 Ultra,release,third,beside others,code,parser-2,sampled,2,36,1486,stop,yes
+m5-third-words,M5 Ultra,release,third,beside others,thinking,coins-1,sampled,2,59,681,stop,yes
+m5-third-words,M5 Ultra,release,third,beside others,code,typescript-9,sampled,2,30,1151,stop,yes
+m5-third-words,M5 Ultra,release,third,beside others,stories,market-3,sampled,2,22,500,stop,yes
+m5-third-words,M5 Ultra,release,third,beside others,code,cache-g,greedy,4,37,1050,stop,yes
+m5-third-words,M5 Ultra,release,third,beside others,thinking,essay-7,sampled,4,51,1500,length,yes
+m5-third-words,M5 Ultra,release,third,beside others,lists,packing-5,sampled,4,32,900,length,yes
+m5-third-words,M5 Ultra,release,third,beside others,languages,spanish-8,sampled,4,23,727,stop,yes
+m5-third-words,M5 Ultra,release,third,after a hang-up,code,rust-14,sampled,1,31,829,stop,yes
+m5-third-words,M5 Ultra,release,third,after a hang-up,stories,letter-10,sampled,1,29,349,stop,yes
+m5-third-words,M5 Ultra,release,third,after a hang-up,thinking,coins-1,sampled,1,59,681,stop,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,thinking,thinking c,sampled,3,52,105,length,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,code,code b,greedy,3,23,580,length,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,stories,text c,sampled,3,23,441,stop,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,thinking,thinking b,sampled,4,74,415,length,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,code,code b,sampled,4,23,674,length,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,stories,text c,greedy,4,23,437,stop,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,stories,text b,sampled,4,21,50,stop,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,stories,text a,sampled,3,22,478,stop,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,stories,text b,sampled,3,21,10,stop,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,code,code a,sampled,3,,,hung up,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,code,code b,greedy,2,23,8,stop,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,thinking,thinking b,sampled,2,,,hung up,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,stories,text c,sampled,3,23,75,length,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,stories,text a,sampled,3,22,101,stop,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,thinking,thinking b,greedy,3,74,513,stop,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,thinking,thinking c,sampled,3,52,43,length,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,stories,text b,greedy,3,21,374,length,yes
+m5-third-come-and-go,M5 Ultra,release,third,come and go,thinking,thinking b,sampled,3,74,688,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,stop string,stop-0,sampled,1,11,109,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,stop string,after-stop-0,sampled,1,14,160,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,stop string,stop-1,greedy,1,22,1,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,stop string,after-stop-1,sampled,1,14,160,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,stop string,stop-2,sampled,1,19,13,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,stop string,after-stop-2,sampled,1,14,141,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,stop string,stop-3,greedy,1,20,27,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,stop string,after-stop-3,sampled,1,14,157,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,four turns,turns-601-1,sampled,1,27,630,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,four turns,turns-601-2,sampled,1,672,900,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,four turns,turns-601-3,sampled,1,1583,900,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,four turns,turns-601-4,sampled,1,2495,183,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,four turns,turns-602-1,sampled,1,45,900,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,four turns,turns-602-2,sampled,1,58,900,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,four turns,turns-602-3,sampled,1,69,900,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,alone,four turns,turns-602-4,sampled,1,90,900,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,beside others,code,parser-2,sampled,2,36,1500,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,beside others,thinking,coins-1,sampled,2,59,1200,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,beside others,code,typescript-9,sampled,2,30,1200,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,beside others,stories,market-3,sampled,2,22,474,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,beside others,code,cache-g,greedy,4,37,897,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,beside others,thinking,essay-7,sampled,4,51,1397,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,beside others,lists,packing-5,sampled,4,32,900,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,beside others,languages,spanish-8,sampled,4,23,800,length,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,after a hang-up,code,rust-14,sampled,1,31,877,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,after a hang-up,stories,letter-10,sampled,1,29,417,stop,yes
+m5-repaired-words,M5 Ultra,DERISKED,third repaired,after a hang-up,thinking,coins-1,sampled,1,59,1200,length,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,thinking,thinking c,sampled,3,52,105,length,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,code,code b,greedy,3,23,580,length,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,stories,text c,sampled,3,23,430,stop,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,thinking,thinking b,sampled,4,74,415,length,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,code,code b,sampled,4,23,674,length,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,stories,text c,greedy,4,23,419,stop,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,stories,text b,sampled,4,21,72,stop,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,stories,text a,sampled,3,22,447,stop,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,stories,text b,sampled,3,21,10,stop,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,code,code a,sampled,3,,,hung up,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,code,code b,greedy,2,23,12,stop,yes
+m5-repaired-come-and-go,M5 Ultra,DERISKED,third repaired,come and go,thinking,thinking b,sampled,2,,,hung up,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,thinking,thinking a,sampled,2,57,868,stop,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,thinking,thinking b,sampled,2,74,583,stop,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,stories,text a,sampled,2,22,487,stop,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,stories,text b,sampled,2,21,510,stop,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,code,code a,sampled,2,24,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,code,code b,sampled,2,23,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,code,code a,sampled,2,24,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,thinking,thinking c,sampled,2,52,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,thinking,thinking a,sampled,3,57,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,thinking,thinking b,sampled,3,74,764,stop,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,thinking,thinking c,sampled,3,52,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,code,code a,sampled,3,24,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,stories,text a,sampled,3,22,556,stop,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,thinking,thinking a,sampled,3,57,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,code,code a,sampled,3,24,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,code,code b,sampled,3,23,900,length,yes
+m5-repaired-words-several,M5 Ultra,DERISKED,third repaired,asked at once,code,code c,sampled,3,25,900,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-1,greedy,1,17,1,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-2,sampled,1,17,2,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-3,greedy,1,17,3,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-4,sampled,1,17,4,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-5,greedy,1,17,5,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-6,sampled,1,17,6,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-7,greedy,1,17,7,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-8,sampled,1,17,8,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-9,greedy,1,17,9,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,token limit,limit-33,greedy,1,17,33,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,stop string,stop-0,sampled,1,11,110,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,stop string,after-stop-0,sampled,1,14,117,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,stop string,stop-1,greedy,1,22,1,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,stop string,after-stop-1,sampled,1,14,160,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,stop string,stop-2,sampled,1,19,13,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,stop string,after-stop-2,sampled,1,14,160,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,stop string,stop-3,greedy,1,20,27,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,stop string,after-stop-3,sampled,1,14,160,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,tool call,tools-read,sampled,1,,,tool call,yes
+pair-third-words,two M3 Ultra,release,third,alone,tool call,tools-write,sampled,1,,,tool call,yes
+pair-third-words,two M3 Ultra,release,third,alone,tool call,tools-command,greedy,1,,,tool call,yes
+pair-third-words,two M3 Ultra,release,third,alone,tool call,tools-answer,sampled,1,,,tool call,yes
+pair-third-words,two M3 Ultra,release,third,alone,picture,picture-chart-g,greedy,1,235,19,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,picture,picture-chart-t,sampled,1,261,900,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,picture,picture-two,sampled,1,410,230,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,picture,picture-later,sampled,1,264,232,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,four turns,turns-601-1,sampled,1,27,698,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,four turns,turns-601-2,sampled,1,740,900,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,four turns,turns-601-3,sampled,1,1651,900,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,four turns,turns-601-4,sampled,1,2563,213,stop,yes
+pair-third-words,two M3 Ultra,release,third,alone,four turns,turns-602-1,sampled,1,45,900,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,four turns,turns-602-2,sampled,1,58,900,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,four turns,turns-602-3,sampled,1,69,900,length,yes
+pair-third-words,two M3 Ultra,release,third,alone,four turns,turns-602-4,sampled,1,90,900,length,yes
+pair-third-words,two M3 Ultra,release,third,beside others,code,parser-2,sampled,2,36,1500,length,yes
+pair-third-words,two M3 Ultra,release,third,beside others,thinking,coins-1,sampled,2,59,1200,length,yes
+pair-third-words,two M3 Ultra,release,third,beside others,code,typescript-9,sampled,2,30,1200,length,yes
+pair-third-words,two M3 Ultra,release,third,beside others,stories,market-3,sampled,2,22,377,stop,yes
+pair-third-words,two M3 Ultra,release,third,beside others,code,cache-g,greedy,4,37,951,stop,yes
+pair-third-words,two M3 Ultra,release,third,beside others,thinking,essay-7,sampled,4,51,1500,length,yes
+pair-third-words,two M3 Ultra,release,third,beside others,lists,packing-5,sampled,4,32,900,length,yes
+pair-third-words,two M3 Ultra,release,third,beside others,languages,spanish-8,sampled,4,23,800,length,yes
+pair-third-words,two M3 Ultra,release,third,after a hang-up,code,rust-14,sampled,1,31,1060,stop,yes
+pair-third-words,two M3 Ultra,release,third,after a hang-up,stories,letter-10,sampled,1,29,381,stop,yes
+pair-third-words,two M3 Ultra,release,third,after a hang-up,thinking,coins-1,sampled,1,59,1200,length,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,thinking,thinking c,sampled,3,52,105,length,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,code,code b,greedy,3,23,580,length,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,stories,text c,sampled,3,23,491,stop,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,thinking,thinking b,sampled,4,74,415,length,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,code,code b,sampled,4,23,674,length,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,stories,text c,greedy,4,23,519,stop,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,stories,text b,sampled,4,21,12,stop,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,stories,text a,sampled,3,22,511,stop,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,stories,text b,sampled,3,21,17,stop,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,code,code a,sampled,3,,,hung up,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,code,code b,greedy,2,23,8,stop,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,thinking,thinking b,sampled,2,,,hung up,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,stories,text c,sampled,3,23,75,length,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,stories,text a,sampled,3,22,87,stop,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,thinking,thinking b,greedy,3,74,415,stop,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,thinking,thinking c,sampled,3,52,43,length,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,stories,text b,greedy,3,21,374,length,yes
+pair-third-come-and-go,two M3 Ultra,release,third,come and go,thinking,thinking b,sampled,3,74,610,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-1,greedy,1,17,1,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-2,sampled,1,17,2,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-3,greedy,1,17,3,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-4,sampled,1,17,4,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-5,greedy,1,17,5,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-6,sampled,1,17,6,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-7,greedy,1,17,7,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-8,sampled,1,17,8,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-9,greedy,1,17,9,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,token limit,limit-33,greedy,1,17,33,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,stop string,stop-0,sampled,1,11,110,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,stop string,after-stop-0,sampled,1,14,117,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,stop string,stop-1,greedy,1,22,1,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,stop string,after-stop-1,sampled,1,14,160,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,stop string,stop-2,sampled,1,19,13,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,stop string,after-stop-2,sampled,1,14,160,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,stop string,stop-3,greedy,1,20,27,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,stop string,after-stop-3,sampled,1,14,160,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,tool call,tools-read,sampled,1,,,tool call,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,tool call,tools-write,sampled,1,,,tool call,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,tool call,tools-command,greedy,1,,,tool call,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,tool call,tools-answer,sampled,1,,,tool call,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,four turns,turns-601-1,sampled,1,27,698,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,four turns,turns-601-2,sampled,1,740,900,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,four turns,turns-601-3,sampled,1,1651,900,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,four turns,turns-601-4,sampled,1,2563,222,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,four turns,turns-602-1,sampled,1,45,900,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,four turns,turns-602-2,sampled,1,58,900,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,four turns,turns-602-3,sampled,1,69,900,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,alone,four turns,turns-602-4,sampled,1,90,900,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,beside others,code,parser-2,sampled,2,36,1500,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,beside others,thinking,coins-1,sampled,2,59,1200,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,beside others,code,typescript-9,sampled,2,30,1200,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,beside others,stories,market-3,sampled,2,22,377,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,beside others,code,cache-g,greedy,4,37,951,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,beside others,thinking,essay-7,sampled,4,51,1500,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,beside others,lists,packing-5,sampled,4,32,900,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,beside others,languages,spanish-8,sampled,4,23,800,length,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,after a hang-up,code,rust-14,sampled,1,31,1060,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,after a hang-up,stories,letter-10,sampled,1,29,381,stop,yes
+pair-repaired-words,two M3 Ultra,release,third repaired,after a hang-up,thinking,coins-1,sampled,1,59,1200,length,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,thinking,thinking c,sampled,3,52,105,length,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,code,code b,greedy,3,23,580,length,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,stories,text c,sampled,3,23,491,stop,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,thinking,thinking b,sampled,4,74,415,length,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,code,code b,sampled,4,23,674,length,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,stories,text c,greedy,4,23,519,stop,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,stories,text b,sampled,4,21,12,stop,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,stories,text a,sampled,3,22,511,stop,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,stories,text b,sampled,3,21,17,stop,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,code,code a,sampled,3,,,hung up,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,code,code b,greedy,2,23,8,stop,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,thinking,thinking b,sampled,2,,,hung up,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,stories,text c,sampled,3,23,75,length,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,stories,text a,sampled,3,22,87,stop,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,thinking,thinking b,greedy,3,74,415,stop,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,thinking,thinking c,sampled,3,52,43,length,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,stories,text b,greedy,3,21,374,length,yes
+pair-repaired-come-and-go,two M3 Ultra,release,third repaired,come and go,thinking,thinking b,sampled,3,74,610,stop,yes
+pair-repaired-words-questions,two M3 Ultra,release,third repaired,alone,code,cache-g,greedy,1,37,951,stop,yes
+pair-repaired-words-questions,two M3 Ultra,release,third repaired,alone,thinking,ferry-g,greedy,1,86,1000,length,yes
+pair-repaired-words-questions,two M3 Ultra,release,third repaired,alone,stories,lighthouse-g,greedy,1,23,601,stop,yes
+pair-repaired-words-questions,two M3 Ultra,release,third repaired,alone,lists,table-g,greedy,1,33,641,stop,yes
+pair-repaired-words-questions,two M3 Ultra,release,third repaired,alone,languages,dutch-g,greedy,1,33,561,stop,yes
+pair-repaired-words-questions,two M3 Ultra,release,third repaired,alone,code,parser-2,sampled,1,36,1500,length,yes
+pair-repaired-words-questions,two M3 Ultra,release,third repaired,alone,thinking,essay-7,sampled,1,51,1500,length,yes
+pair-repaired-words-questions,two M3 Ultra,release,third repaired,alone,languages,spanish-8,sampled,1,23,800,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,thinking,thinking a,sampled,2,57,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,thinking,thinking b,sampled,2,74,305,stop,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,stories,text a,sampled,2,22,466,stop,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,stories,text b,sampled,2,21,465,stop,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,code,code a,sampled,2,24,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,code,code b,sampled,2,23,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,code,code a,sampled,2,24,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,thinking,thinking c,sampled,2,52,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,thinking,thinking a,sampled,3,57,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,thinking,thinking b,sampled,3,74,433,stop,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,thinking,thinking c,sampled,3,52,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,code,code a,sampled,3,24,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,stories,text a,sampled,3,22,518,stop,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,thinking,thinking a,sampled,3,57,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,code,code a,sampled,3,24,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,code,code b,sampled,3,23,900,length,yes
+pair-repaired-words-several,two M3 Ultra,release,third repaired,asked at once,code,code c,sampled,3,25,900,length,yes
+pair-repaired-words-several-long,two M3 Ultra,release,third repaired,asked at once,thinking,thinking a,sampled,2,41168,589,stop,yes
+pair-repaired-words-several-long,two M3 Ultra,release,third repaired,asked at once,thinking,thinking b,sampled,2,41156,294,stop,yes
+pair-repaired-words-several-long,two M3 Ultra,release,third repaired,asked at once,code,code a,sampled,2,41135,900,length,yes
+pair-repaired-words-several-long,two M3 Ultra,release,third repaired,asked at once,code,code b,sampled,2,41105,900,length,yes
+pair-repaired-words-several-long,two M3 Ultra,release,third repaired,asked at once,code,code a,sampled,2,41135,900,length,yes
+pair-repaired-words-several-long,two M3 Ultra,release,third repaired,asked at once,thinking,thinking c,sampled,2,41134,533,stop,yes

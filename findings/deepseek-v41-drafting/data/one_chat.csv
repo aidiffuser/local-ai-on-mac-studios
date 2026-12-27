@@ -1,0 +1,229 @@
+run,machine,build,version,kind,question,drawn,chats_at_once,prompt_tokens,tokens,ended,plain_tok_s,drafted_tok_s,plain_write_s,drafted_write_s,plain_longest_wait_s,drafted_longest_wait_s,same_words,plain_hash,drafted_hash
+m5-first-questions,M5 Ultra,release,first,code,cache-g,greedy,1,37,1050,stop,50.69,115.50,20.694,9.082,0.040,0.216,yes,c578ab107f8bd15e47f1,c578ab107f8bd15e47f1
+m5-first-questions,M5 Ultra,release,first,thinking,ferry-g,greedy,1,86,1000,length,50.63,83.11,19.730,12.020,0.041,0.062,yes,0e98bbc175613d486b02,0e98bbc175613d486b02
+m5-first-questions,M5 Ultra,release,first,stories,lighthouse-g,greedy,1,23,707,stop,50.81,64.73,13.896,10.907,0.028,0.217,yes,b786ea189b76b5217d97,b786ea189b76b5217d97
+m5-first-questions,M5 Ultra,release,first,lists,table-g,greedy,1,33,581,stop,50.87,65.81,11.402,8.813,0.040,0.087,yes,5446732484d27670b4b1,5446732484d27670b4b1
+m5-first-questions,M5 Ultra,release,first,copy,rename-g,greedy,1,210,264,stop,50.96,123.80,5.161,2.124,0.040,0.049,yes,9a4ef60bee0a6220bcf8,9a4ef60bee0a6220bcf8
+m5-first-questions,M5 Ultra,release,first,code,json-g,greedy,1,36,648,stop,50.38,105.70,12.841,6.121,0.186,0.067,yes,1e44aac8cca4890f8b0a,1e44aac8cca4890f8b0a
+m5-first-questions,M5 Ultra,release,first,languages,dutch-g,greedy,1,33,470,stop,50.90,62.66,9.214,7.485,0.029,0.046,yes,5067781ba0100715ad0b,5067781ba0100715ad0b
+m5-first-questions,M5 Ultra,release,first,thinking,bug-g,greedy,1,99,1143,stop,50.67,86.34,22.537,13.227,0.048,0.054,yes,040a79692d590e4dbaa2,040a79692d590e4dbaa2
+m5-first-questions,M5 Ultra,release,first,thinking,coins-1,sampled,1,59,681,stop,50.71,90.46,13.409,7.517,0.041,0.097,yes,bf3aba6f9cd3b80637a4,bf3aba6f9cd3b80637a4
+m5-first-questions,M5 Ultra,release,first,code,parser-2,sampled,1,36,1486,stop,50.58,102.22,29.360,14.527,0.040,0.224,yes,96073a2e3ffc056acd20,96073a2e3ffc056acd20
+m5-first-questions,M5 Ultra,release,first,stories,market-3,sampled,1,22,500,stop,50.84,60.00,9.816,8.317,0.029,0.045,yes,29129df1be108cf93331,29129df1be108cf93331
+m5-first-questions,M5 Ultra,release,first,thinking,schedule-4,sampled,1,76,1500,length,50.54,64.08,29.658,23.392,0.043,0.213,yes,ec8725cec80078024a44,ec8725cec80078024a44
+m5-first-questions,M5 Ultra,release,first,lists,packing-5,sampled,1,32,900,length,50.16,79.37,17.922,11.327,0.041,0.051,yes,cdf09561141ef79e8d9d,cdf09561141ef79e8d9d
+m5-first-questions,M5 Ultra,release,first,code,sql-6,sampled,1,32,1056,stop,50.65,97.45,20.830,10.826,0.228,0.054,yes,ed4a76f4f792e305ca4b,ed4a76f4f792e305ca4b
+m5-first-questions,M5 Ultra,release,first,thinking,essay-7,sampled,1,51,1500,length,50.53,56.89,29.663,26.349,0.205,0.051,yes,852bec58453f50621a72,852bec58453f50621a72
+m5-first-questions,M5 Ultra,release,first,languages,spanish-8,sampled,1,23,727,stop,50.72,80.79,14.313,8.986,0.059,0.091,yes,cb72258cb2354464ee5f,cb72258cb2354464ee5f
+m5-first-questions,M5 Ultra,release,first,code,typescript-9,sampled,1,30,1151,stop,50.35,98.15,22.839,11.716,0.233,0.057,yes,e0ca78473dc1e8052bc4,e0ca78473dc1e8052bc4
+m5-first-questions,M5 Ultra,release,first,stories,letter-10,sampled,1,29,349,stop,50.91,64.47,6.836,5.398,0.029,0.047,yes,59f769182d680a123c91,59f769182d680a123c91
+m5-first-questions,M5 Ultra,release,first,thinking,primes-11,sampled,1,47,771,stop,50.69,75.39,15.190,10.214,0.040,0.049,yes,c1dc51cd58a86c507eb5,c1dc51cd58a86c507eb5
+m5-first-questions,M5 Ultra,release,first,lists,quiz-12,sampled,1,27,441,stop,50.83,102.56,8.656,4.290,0.053,0.213,yes,108f688bbe05aaa3d6a7,108f688bbe05aaa3d6a7
+m5-first-questions,M5 Ultra,release,first,copy,extend-13,sampled,1,195,211,stop,50.98,125.77,4.119,1.670,0.040,0.048,yes,1a4403b642d766323580,1a4403b642d766323580
+m5-first-questions,M5 Ultra,release,first,code,rust-14,sampled,1,31,829,stop,50.72,91.31,16.325,9.068,0.041,0.059,yes,d6a2d4bff94f6d0bb78f,d6a2d4bff94f6d0bb78f
+m5-first-questions,M5 Ultra,release,first,thinking,weights-15,sampled,1,57,2000,length,50.52,75.54,39.571,26.462,0.049,0.229,yes,46383efc6e98bfe778f3,46383efc6e98bfe778f3
+m5-first-questions,M5 Ultra,release,first,stories,penalty-16,sampled,1,20,229,stop,50.98,51.19,4.472,4.454,0.020,0.027,yes,ea3e6a7b700119699968,ea3e6a7b700119699968
+m5-second-questions,M5 Ultra,release,second,code,cache-g,greedy,1,37,1050,stop,50.69,123.84,20.696,8.471,0.040,0.212,yes,c578ab107f8bd15e47f1,c578ab107f8bd15e47f1
+m5-second-questions,M5 Ultra,release,second,thinking,ferry-g,greedy,1,86,1000,length,50.62,88.96,19.734,11.230,0.040,0.054,yes,0e98bbc175613d486b02,0e98bbc175613d486b02
+m5-second-questions,M5 Ultra,release,second,stories,lighthouse-g,greedy,1,23,707,stop,50.79,71.04,13.900,9.939,0.032,0.222,yes,b786ea189b76b5217d97,b786ea189b76b5217d97
+m5-second-questions,M5 Ultra,release,second,lists,table-g,greedy,1,33,581,stop,50.84,70.10,11.407,8.274,0.040,0.085,yes,5446732484d27670b4b1,5446732484d27670b4b1
+m5-second-questions,M5 Ultra,release,second,copy,rename-g,greedy,1,210,264,stop,50.93,132.23,5.164,1.989,0.040,0.052,yes,9a4ef60bee0a6220bcf8,9a4ef60bee0a6220bcf8
+m5-second-questions,M5 Ultra,release,second,code,json-g,greedy,1,36,648,stop,50.81,113.50,12.734,5.700,0.040,0.198,yes,1e44aac8cca4890f8b0a,1e44aac8cca4890f8b0a
+m5-second-questions,M5 Ultra,release,second,languages,dutch-g,greedy,1,33,470,stop,50.88,67.59,9.217,6.939,0.033,0.044,yes,5067781ba0100715ad0b,5067781ba0100715ad0b
+m5-second-questions,M5 Ultra,release,second,thinking,bug-g,greedy,1,99,1143,stop,50.65,93.19,22.548,12.254,0.041,0.053,yes,040a79692d590e4dbaa2,040a79692d590e4dbaa2
+m5-second-questions,M5 Ultra,release,second,thinking,coins-1,sampled,1,59,681,stop,50.70,96.60,13.413,7.039,0.040,0.227,yes,bf3aba6f9cd3b80637a4,bf3aba6f9cd3b80637a4
+m5-second-questions,M5 Ultra,release,second,code,parser-2,sampled,1,36,1486,stop,50.57,110.01,29.367,13.499,0.040,0.075,yes,96073a2e3ffc056acd20,96073a2e3ffc056acd20
+m5-second-questions,M5 Ultra,release,second,stories,market-3,sampled,1,22,500,stop,50.79,65.47,9.825,7.621,0.037,0.096,yes,29129df1be108cf93331,29129df1be108cf93331
+m5-second-questions,M5 Ultra,release,second,thinking,schedule-4,sampled,1,76,1500,length,50.53,68.47,29.665,21.893,0.047,0.291,yes,ec8725cec80078024a44,ec8725cec80078024a44
+m5-second-questions,M5 Ultra,release,second,lists,packing-5,sampled,1,32,900,length,50.12,84.92,17.936,10.586,0.040,0.048,yes,cdf09561141ef79e8d9d,cdf09561141ef79e8d9d
+m5-second-questions,M5 Ultra,release,second,code,sql-6,sampled,1,32,1056,stop,50.63,103.16,20.836,10.226,0.040,0.215,yes,ed4a76f4f792e305ca4b,ed4a76f4f792e305ca4b
+m5-second-questions,M5 Ultra,release,second,thinking,essay-7,sampled,1,51,1500,length,50.52,61.00,29.669,24.575,0.206,0.047,yes,852bec58453f50621a72,852bec58453f50621a72
+m5-second-questions,M5 Ultra,release,second,languages,spanish-8,sampled,1,23,727,stop,50.71,87.58,14.316,8.289,0.059,0.085,yes,cb72258cb2354464ee5f,cb72258cb2354464ee5f
+m5-second-questions,M5 Ultra,release,second,code,typescript-9,sampled,1,30,1151,stop,50.33,103.89,22.848,11.070,0.042,0.055,yes,e0ca78473dc1e8052bc4,e0ca78473dc1e8052bc4
+m5-second-questions,M5 Ultra,release,second,stories,letter-10,sampled,1,29,349,stop,51.90,68.24,6.705,5.100,0.052,0.044,yes,59f769182d680a123c91,59f769182d680a123c91
+m5-second-questions,M5 Ultra,release,second,thinking,primes-11,sampled,1,47,771,stop,50.67,81.16,15.197,9.488,0.042,0.052,yes,c1dc51cd58a86c507eb5,c1dc51cd58a86c507eb5
+m5-second-questions,M5 Ultra,release,second,lists,quiz-12,sampled,1,27,441,stop,50.84,109.65,8.655,4.013,0.039,0.045,yes,108f688bbe05aaa3d6a7,108f688bbe05aaa3d6a7
+m5-second-questions,M5 Ultra,release,second,copy,extend-13,sampled,1,195,211,stop,50.95,134.60,4.122,1.560,0.040,0.054,yes,1a4403b642d766323580,1a4403b642d766323580
+m5-second-questions,M5 Ultra,release,second,code,rust-14,sampled,1,31,829,stop,50.67,97.58,16.341,8.486,0.291,0.050,yes,d6a2d4bff94f6d0bb78f,d6a2d4bff94f6d0bb78f
+m5-second-questions,M5 Ultra,release,second,thinking,weights-15,sampled,1,57,2000,length,50.50,80.51,39.588,24.829,0.222,0.064,yes,46383efc6e98bfe778f3,46383efc6e98bfe778f3
+m5-second-questions,M5 Ultra,release,second,stories,penalty-16,sampled,1,20,229,stop,50.93,51.14,4.476,4.459,0.026,0.028,yes,ea3e6a7b700119699968,ea3e6a7b700119699968
+m5-second-long,M5 Ultra,release,second,long chat,report-300000-g,greedy,1,300205,1000,length,48.62,73.14,20.549,13.658,0.045,0.056,yes,7ea95335bc0cb9f104cb,7ea95335bc0cb9f104cb
+m5-second-long,M5 Ultra,release,second,long chat,report-300000-t,sampled,1,300205,1000,length,48.56,66.45,20.574,15.035,0.203,0.073,yes,62f10b53bb944ea5035b,62f10b53bb944ea5035b
+m5-second-long,M5 Ultra,release,second,long chat,report-1047300-g,greedy,1,1047736,1000,length,45.57,60.24,21.922,16.583,0.052,0.065,yes,f3c3bcfd1f5f51b15ca4,f3c3bcfd1f5f51b15ca4
+m5-second-long,M5 Ultra,release,second,long chat,report-1047300-t,sampled,1,1047736,1000,length,45.46,64.60,21.975,15.466,0.057,0.072,yes,f594a796e67dbcec1eda,f594a796e67dbcec1eda
+m5-third-questions,M5 Ultra,release,third,code,cache-g,greedy,1,37,1050,stop,50.70,132.51,20.692,7.917,0.040,0.044,yes,c578ab107f8bd15e47f1,c578ab107f8bd15e47f1
+m5-third-questions,M5 Ultra,release,third,thinking,ferry-g,greedy,1,86,1000,length,50.36,91.82,19.839,10.880,0.168,0.069,yes,0e98bbc175613d486b02,0e98bbc175613d486b02
+m5-third-questions,M5 Ultra,release,third,stories,lighthouse-g,greedy,1,23,707,stop,50.79,71.90,13.899,9.819,0.028,0.043,yes,b786ea189b76b5217d97,b786ea189b76b5217d97
+m5-third-questions,M5 Ultra,release,third,lists,table-g,greedy,1,33,581,stop,50.86,72.14,11.403,8.040,0.040,0.072,yes,5446732484d27670b4b1,5446732484d27670b4b1
+m5-third-questions,M5 Ultra,release,third,copy,rename-g,greedy,1,210,264,stop,50.94,141.90,5.163,1.853,0.208,0.042,yes,9a4ef60bee0a6220bcf8,9a4ef60bee0a6220bcf8
+m5-third-questions,M5 Ultra,release,third,code,json-g,greedy,1,36,648,stop,50.81,120.40,12.734,5.374,0.040,0.049,yes,1e44aac8cca4890f8b0a,1e44aac8cca4890f8b0a
+m5-third-questions,M5 Ultra,release,third,languages,dutch-g,greedy,1,33,470,stop,50.88,70.02,9.218,6.698,0.023,0.039,yes,5067781ba0100715ad0b,5067781ba0100715ad0b
+m5-third-questions,M5 Ultra,release,third,thinking,bug-g,greedy,1,99,1143,stop,50.65,98.77,22.546,11.562,0.040,0.082,yes,040a79692d590e4dbaa2,040a79692d590e4dbaa2
+m5-third-questions,M5 Ultra,release,third,thinking,coins-1,sampled,1,59,681,stop,50.70,103.60,13.411,6.564,0.047,0.058,yes,bf3aba6f9cd3b80637a4,bf3aba6f9cd3b80637a4
+m5-third-questions,M5 Ultra,release,third,code,parser-2,sampled,1,36,1486,stop,50.56,119.92,29.372,12.384,0.209,0.070,yes,96073a2e3ffc056acd20,96073a2e3ffc056acd20
+m5-third-questions,M5 Ultra,release,third,stories,market-3,sampled,1,22,500,stop,50.80,67.03,9.823,7.445,0.031,0.040,yes,29129df1be108cf93331,29129df1be108cf93331
+m5-third-questions,M5 Ultra,release,third,thinking,schedule-4,sampled,1,76,1500,length,50.51,70.52,29.678,21.256,0.215,0.056,yes,ec8725cec80078024a44,ec8725cec80078024a44
+m5-third-questions,M5 Ultra,release,third,lists,packing-5,sampled,1,32,900,length,50.14,87.40,17.930,10.286,0.041,0.074,yes,cdf09561141ef79e8d9d,cdf09561141ef79e8d9d
+m5-third-questions,M5 Ultra,release,third,code,sql-6,sampled,1,32,1056,stop,50.64,112.95,20.834,9.341,0.223,0.046,yes,ed4a76f4f792e305ca4b,ed4a76f4f792e305ca4b
+m5-third-questions,M5 Ultra,release,third,thinking,essay-7,sampled,1,51,1500,length,50.53,64.96,29.665,23.076,0.219,0.043,yes,852bec58453f50621a72,852bec58453f50621a72
+m5-third-questions,M5 Ultra,release,third,languages,spanish-8,sampled,1,23,727,stop,50.73,93.02,14.312,7.805,0.060,0.074,yes,cb72258cb2354464ee5f,cb72258cb2354464ee5f
+m5-third-questions,M5 Ultra,release,third,code,typescript-9,sampled,1,30,1151,stop,50.33,107.11,22.850,10.736,0.247,0.049,yes,e0ca78473dc1e8052bc4,e0ca78473dc1e8052bc4
+m5-third-questions,M5 Ultra,release,third,stories,letter-10,sampled,1,29,349,stop,50.86,70.29,6.842,4.951,0.026,0.046,yes,59f769182d680a123c91,59f769182d680a123c91
+m5-third-questions,M5 Ultra,release,third,thinking,primes-11,sampled,1,47,771,stop,50.68,84.04,15.193,9.163,0.040,0.050,yes,c1dc51cd58a86c507eb5,c1dc51cd58a86c507eb5
+m5-third-questions,M5 Ultra,release,third,lists,quiz-12,sampled,1,27,441,stop,50.82,113.30,8.658,3.883,0.040,0.049,yes,108f688bbe05aaa3d6a7,108f688bbe05aaa3d6a7
+m5-third-questions,M5 Ultra,release,third,copy,extend-13,sampled,1,195,211,stop,51.38,135.86,4.087,1.546,0.047,0.187,yes,1a4403b642d766323580,1a4403b642d766323580
+m5-third-questions,M5 Ultra,release,third,code,rust-14,sampled,1,31,829,stop,50.68,102.22,16.339,8.100,0.040,0.052,yes,d6a2d4bff94f6d0bb78f,d6a2d4bff94f6d0bb78f
+m5-third-questions,M5 Ultra,release,third,thinking,weights-15,sampled,1,57,2000,length,50.51,82.54,39.576,24.220,0.218,0.067,yes,46383efc6e98bfe778f3,46383efc6e98bfe778f3
+m5-third-questions,M5 Ultra,release,third,stories,penalty-16,sampled,1,20,229,stop,50.94,51.18,4.476,4.455,0.027,0.026,yes,ea3e6a7b700119699968,ea3e6a7b700119699968
+m5-third-long,M5 Ultra,release,third,long chat,report-300000-g,greedy,1,300205,1000,length,48.63,77.83,20.545,12.836,0.050,0.238,yes,7ea95335bc0cb9f104cb,7ea95335bc0cb9f104cb
+m5-third-long,M5 Ultra,release,third,long chat,report-300000-t,sampled,1,300205,1000,length,48.57,71.82,20.567,13.911,0.055,0.264,yes,62f10b53bb944ea5035b,62f10b53bb944ea5035b
+m5-third-long,M5 Ultra,release,third,long chat,report-1047300-g,greedy,1,1047736,1000,length,45.55,69.08,21.931,14.462,0.052,0.053,yes,f3c3bcfd1f5f51b15ca4,f3c3bcfd1f5f51b15ca4
+m5-third-long,M5 Ultra,release,third,long chat,report-1047300-t,sampled,1,1047736,1000,length,45.52,75.18,21.945,13.287,0.053,0.135,yes,f594a796e67dbcec1eda,f594a796e67dbcec1eda
+m5-third-derisked,M5 Ultra,DERISKED,third,code,cache-g,greedy,1,37,897,stop,50.80,127.30,17.637,7.038,0.040,0.048,yes,41da71f620543f91e3dc,41da71f620543f91e3dc
+m5-third-derisked,M5 Ultra,DERISKED,third,thinking,ferry-g,greedy,1,86,1000,length,50.64,91.17,19.726,10.957,0.222,0.043,yes,1603c7a5e5b002fe21f1,1603c7a5e5b002fe21f1
+m5-third-derisked,M5 Ultra,DERISKED,third,stories,lighthouse-g,greedy,1,23,642,stop,50.82,68.30,12.613,9.385,0.027,0.040,yes,111bf5bfcc38ae7e0b90,111bf5bfcc38ae7e0b90
+m5-third-derisked,M5 Ultra,DERISKED,third,code,parser-2,sampled,1,36,1500,length,50.54,124.45,29.662,12.045,0.213,0.050,yes,b259dfe26d74dbd6a630,b259dfe26d74dbd6a630
+m5-third-derisked,M5 Ultra,DERISKED,third,stories,market-3,sampled,1,22,474,stop,50.84,65.92,9.303,7.175,0.032,0.039,yes,de24938b091ed88a3ee3,de24938b091ed88a3ee3
+m5-third-derisked,M5 Ultra,DERISKED,third,thinking,essay-7,sampled,1,51,1397,stop,50.59,66.06,27.593,21.133,0.209,0.053,yes,6c48b59a84c987dcb3e9,6c48b59a84c987dcb3e9
+m5-third-derisked,M5 Ultra,DERISKED,third,languages,spanish-8,sampled,1,23,800,length,50.62,92.34,15.784,8.653,0.040,0.059,yes,e3a3cc49a99b0b0fc2dd,e3a3cc49a99b0b0fc2dd
+m5-third-derisked,M5 Ultra,DERISKED,third,picture,picture-chart-g,greedy,1,235,19,stop,54.66,112.13,0.329,0.161,0.020,0.040,yes,926ac94d13d2e2ac5bb2,926ac94d13d2e2ac5bb2
+m5-third-derisked,M5 Ultra,DERISKED,third,picture,picture-chart-t,sampled,1,261,784,stop,50.63,110.24,15.466,7.102,0.273,0.070,yes,dd106fe649a849557d0f,dd106fe649a849557d0f
+m5-third-derisked,M5 Ultra,DERISKED,third,picture,picture-two,sampled,1,410,150,stop,50.98,97.70,2.923,1.525,0.030,0.043,yes,04ae5ae2c4b7505b6065,04ae5ae2c4b7505b6065
+m5-third-derisked,M5 Ultra,DERISKED,third,picture,picture-later,sampled,1,264,207,stop,50.96,92.45,4.043,2.228,0.040,0.054,yes,1f7df29880b76f6cb144,1f7df29880b76f6cb144
+pair-first-questions,two M3 Ultra,release,first,code,cache-g,greedy,1,37,951,stop,48.13,101.61,19.740,9.350,0.325,0.069,yes,b9ae2d66a50c7be2a064,b9ae2d66a50c7be2a064
+pair-first-questions,two M3 Ultra,release,first,thinking,ferry-g,greedy,1,86,1000,length,48.13,71.04,20.757,14.062,0.045,0.070,yes,afa3caeb3a97a3268421,afa3caeb3a97a3268421
+pair-first-questions,two M3 Ultra,release,first,stories,lighthouse-g,greedy,1,23,601,stop,48.34,48.34,12.411,12.412,0.398,0.064,yes,40073ffd8b4816956141,40073ffd8b4816956141
+pair-first-questions,two M3 Ultra,release,first,lists,table-g,greedy,1,33,641,stop,48.40,58.74,13.223,10.896,0.045,0.066,yes,3df47256a0adb29869ce,3df47256a0adb29869ce
+pair-first-questions,two M3 Ultra,release,first,copy,rename-g,greedy,1,210,264,stop,48.56,102.92,5.416,2.555,0.042,0.070,yes,af133ce76bf7b0e4d0d7,af133ce76bf7b0e4d0d7
+pair-first-questions,two M3 Ultra,release,first,code,json-g,greedy,1,36,636,stop,48.36,93.33,13.132,6.804,0.043,0.480,yes,5cf744e93e83ffa57fa5,5cf744e93e83ffa57fa5
+pair-first-questions,two M3 Ultra,release,first,languages,dutch-g,greedy,1,33,561,stop,48.31,48.77,11.593,11.482,0.034,0.061,yes,fa5c6e999b05f2c0b5f8,fa5c6e999b05f2c0b5f8
+pair-first-questions,two M3 Ultra,release,first,thinking,bug-g,greedy,1,99,868,stop,48.08,72.09,18.033,12.027,0.054,0.100,yes,ec920df482268bf68c32,ec920df482268bf68c32
+pair-first-questions,two M3 Ultra,release,first,thinking,coins-1,sampled,1,59,1200,length,47.60,75.64,25.187,15.852,0.048,0.337,yes,67bd238693770867f34d,67bd238693770867f34d
+pair-first-questions,two M3 Ultra,release,first,code,parser-2,sampled,1,36,1500,length,47.49,96.22,31.564,15.579,0.369,0.095,yes,199367e1065673fde088,199367e1065673fde088
+pair-first-questions,two M3 Ultra,release,first,stories,market-3,sampled,1,22,377,stop,48.43,47.66,7.764,7.890,0.034,0.052,yes,031f4109e79babeaf8af,031f4109e79babeaf8af
+pair-first-questions,two M3 Ultra,release,first,thinking,schedule-4,sampled,1,76,1500,length,47.69,56.12,31.432,26.711,0.365,0.151,yes,9c4a427e066fc66365b3,9c4a427e066fc66365b3
+pair-first-questions,two M3 Ultra,release,first,lists,packing-5,sampled,1,32,900,length,47.42,66.13,18.960,13.595,0.365,0.089,yes,a7a72859c62081d90366,a7a72859c62081d90366
+pair-first-questions,two M3 Ultra,release,first,code,sql-6,sampled,1,32,1149,stop,47.16,81.29,24.345,14.123,0.092,0.072,yes,262db5f614ee3abb2020,262db5f614ee3abb2020
+pair-first-questions,two M3 Ultra,release,first,thinking,essay-7,sampled,1,51,1500,length,47.68,47.65,31.439,31.457,0.044,0.438,yes,982586527b24fd8973f8,982586527b24fd8973f8
+pair-first-questions,two M3 Ultra,release,first,languages,spanish-8,sampled,1,23,800,length,47.91,70.03,16.676,11.409,0.359,0.068,yes,a571f124e0c29b11a3c9,a571f124e0c29b11a3c9
+pair-first-questions,two M3 Ultra,release,first,code,typescript-9,sampled,1,30,1200,length,47.25,80.29,25.373,14.933,0.298,0.093,yes,89f41f2f3fbc50e34194,89f41f2f3fbc50e34194
+pair-first-questions,two M3 Ultra,release,first,stories,letter-10,sampled,1,29,381,stop,47.00,57.14,8.084,6.650,0.345,0.070,yes,52ca9cac68795eedc2ee,52ca9cac68795eedc2ee
+pair-first-questions,two M3 Ultra,release,first,thinking,primes-11,sampled,1,47,954,stop,48.08,69.81,19.821,13.652,0.043,0.077,yes,0b1b9d604a2537f5752a,0b1b9d604a2537f5752a
+pair-first-questions,two M3 Ultra,release,first,lists,quiz-12,sampled,1,27,469,stop,48.31,87.68,9.686,5.338,0.308,0.404,yes,64a9daf7b7d73ae99a7c,64a9daf7b7d73ae99a7c
+pair-first-questions,two M3 Ultra,release,first,copy,extend-13,sampled,1,195,211,stop,48.59,103.60,4.322,2.027,0.043,0.074,yes,53462345a54c71fcecd6,53462345a54c71fcecd6
+pair-first-questions,two M3 Ultra,release,first,code,rust-14,sampled,1,31,1060,stop,48.11,86.99,22.013,12.174,0.043,0.085,yes,e662434d2f7b8974d551,e662434d2f7b8974d551
+pair-first-questions,two M3 Ultra,release,first,thinking,weights-15,sampled,1,57,2000,length,46.90,69.01,42.624,28.966,0.123,0.344,yes,6355bd085f765295a97c,6355bd085f765295a97c
+pair-first-questions,two M3 Ultra,release,first,stories,penalty-16,sampled,1,20,194,stop,48.97,49.28,3.941,3.917,0.309,0.343,yes,43050fdb1c34e2e881c4,43050fdb1c34e2e881c4
+pair-second-questions,two M3 Ultra,release,second,code,cache-g,greedy,1,37,951,stop,48.11,112.91,19.748,8.414,0.045,0.311,yes,b9ae2d66a50c7be2a064,b9ae2d66a50c7be2a064
+pair-second-questions,two M3 Ultra,release,second,thinking,ferry-g,greedy,1,86,1000,length,48.24,80.78,20.707,12.367,0.168,0.084,yes,afa3caeb3a97a3268421,afa3caeb3a97a3268421
+pair-second-questions,two M3 Ultra,release,second,stories,lighthouse-g,greedy,1,23,601,stop,48.36,49.42,12.406,12.142,0.036,0.308,yes,40073ffd8b4816956141,40073ffd8b4816956141
+pair-second-questions,two M3 Ultra,release,second,lists,table-g,greedy,1,33,641,stop,48.32,66.12,13.246,9.679,0.368,0.060,yes,3df47256a0adb29869ce,3df47256a0adb29869ce
+pair-second-questions,two M3 Ultra,release,second,copy,rename-g,greedy,1,210,264,stop,48.48,114.09,5.425,2.305,0.044,0.066,yes,af133ce76bf7b0e4d0d7,af133ce76bf7b0e4d0d7
+pair-second-questions,two M3 Ultra,release,second,code,json-g,greedy,1,36,636,stop,48.38,104.36,13.125,6.085,0.302,0.088,yes,5cf744e93e83ffa57fa5,5cf744e93e83ffa57fa5
+pair-second-questions,two M3 Ultra,release,second,languages,dutch-g,greedy,1,33,561,stop,48.14,50.10,11.632,11.177,0.198,0.341,yes,fa5c6e999b05f2c0b5f8,fa5c6e999b05f2c0b5f8
+pair-second-questions,two M3 Ultra,release,second,thinking,bug-g,greedy,1,99,868,stop,47.97,82.06,18.074,10.566,0.049,0.304,yes,ec920df482268bf68c32,ec920df482268bf68c32
+pair-second-questions,two M3 Ultra,release,second,thinking,coins-1,sampled,1,59,1200,length,47.65,85.66,25.160,13.996,0.399,0.058,yes,67bd238693770867f34d,67bd238693770867f34d
+pair-second-questions,two M3 Ultra,release,second,code,parser-2,sampled,1,36,1500,length,47.44,105.55,31.599,14.202,0.318,0.392,yes,199367e1065673fde088,199367e1065673fde088
+pair-second-questions,two M3 Ultra,release,second,stories,market-3,sampled,1,22,377,stop,48.21,48.31,7.800,7.784,0.034,0.048,yes,031f4109e79babeaf8af,031f4109e79babeaf8af
+pair-second-questions,two M3 Ultra,release,second,thinking,schedule-4,sampled,1,76,1500,length,47.51,63.94,31.548,23.445,0.308,0.438,yes,9c4a427e066fc66365b3,9c4a427e066fc66365b3
+pair-second-questions,two M3 Ultra,release,second,lists,packing-5,sampled,1,32,900,length,47.02,73.26,19.119,12.271,0.330,0.078,yes,a7a72859c62081d90366,a7a72859c62081d90366
+pair-second-questions,two M3 Ultra,release,second,code,sql-6,sampled,1,32,1149,stop,47.50,90.99,24.170,12.616,0.370,0.088,yes,262db5f614ee3abb2020,262db5f614ee3abb2020
+pair-second-questions,two M3 Ultra,release,second,thinking,essay-7,sampled,1,51,1500,length,47.39,48.67,31.628,30.798,0.395,0.323,yes,982586527b24fd8973f8,982586527b24fd8973f8
+pair-second-questions,two M3 Ultra,release,second,languages,spanish-8,sampled,1,23,800,length,47.78,79.13,16.722,10.097,0.307,0.062,yes,a571f124e0c29b11a3c9,a571f124e0c29b11a3c9
+pair-second-questions,two M3 Ultra,release,second,code,typescript-9,sampled,1,30,1200,length,47.31,88.97,25.342,13.476,0.069,0.391,yes,89f41f2f3fbc50e34194,89f41f2f3fbc50e34194
+pair-second-questions,two M3 Ultra,release,second,stories,letter-10,sampled,1,29,381,stop,48.07,63.08,7.905,6.025,0.304,0.066,yes,52ca9cac68795eedc2ee,52ca9cac68795eedc2ee
+pair-second-questions,two M3 Ultra,release,second,thinking,primes-11,sampled,1,47,954,stop,47.48,76.71,20.072,12.424,0.393,0.071,yes,0b1b9d604a2537f5752a,0b1b9d604a2537f5752a
+pair-second-questions,two M3 Ultra,release,second,lists,quiz-12,sampled,1,27,469,stop,47.73,95.55,9.805,4.898,0.042,0.060,yes,64a9daf7b7d73ae99a7c,64a9daf7b7d73ae99a7c
+pair-second-questions,two M3 Ultra,release,second,copy,extend-13,sampled,1,195,211,stop,48.04,110.78,4.371,1.896,0.287,0.079,yes,53462345a54c71fcecd6,53462345a54c71fcecd6
+pair-second-questions,two M3 Ultra,release,second,code,rust-14,sampled,1,31,1060,stop,46.96,92.75,22.551,11.418,0.364,0.123,yes,e662434d2f7b8974d551,e662434d2f7b8974d551
+pair-second-questions,two M3 Ultra,release,second,thinking,weights-15,sampled,1,57,2000,length,47.20,77.01,42.350,25.959,0.407,0.330,yes,6355bd085f765295a97c,6355bd085f765295a97c
+pair-second-questions,two M3 Ultra,release,second,stories,penalty-16,sampled,1,20,194,stop,48.15,48.85,4.008,3.951,0.042,0.033,yes,43050fdb1c34e2e881c4,43050fdb1c34e2e881c4
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-1,greedy,1,17,1,length,,,0.000,0.000,0.000,0.000,yes,88a8cc1aca177b4d20ef,88a8cc1aca177b4d20ef
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-2,sampled,1,17,2,length,45.34,45.42,0.022,0.022,0.022,0.022,yes,8f3a03e16c526b65b76d,8f3a03e16c526b65b76d
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-3,greedy,1,17,3,length,47.75,48.46,0.042,0.041,0.023,0.021,yes,092ba02ec7be4c6e2ed8,092ba02ec7be4c6e2ed8
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-4,sampled,1,17,4,length,49.66,47.73,0.060,0.063,0.022,0.022,yes,76459a173ceee312ea5a,76459a173ceee312ea5a
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-5,greedy,1,17,5,length,51.37,57.51,0.078,0.070,0.024,0.023,yes,3eeebe01d0a985fc584e,3eeebe01d0a985fc584e
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-6,sampled,1,17,6,length,47.20,47.94,0.106,0.104,0.024,0.022,yes,e32daf462345eaf51bfc,e32daf462345eaf51bfc
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-7,greedy,1,17,7,length,47.24,48.64,0.127,0.123,0.031,0.022,yes,6644ef738179b1a4c6b2,6644ef738179b1a4c6b2
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-8,sampled,1,17,8,length,47.84,48.26,0.146,0.145,0.026,0.023,yes,30acc24cfc59abae620e,30acc24cfc59abae620e
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-9,greedy,1,17,9,length,23.70,48.99,0.338,0.163,0.257,0.022,yes,4e104c592b14874dc853,4e104c592b14874dc853
+pair-second-questions,two M3 Ultra,release,second,token limit,limit-33,greedy,1,17,33,length,55.76,92.51,0.574,0.346,0.050,0.060,yes,3c63b15df00f7597a355,3c63b15df00f7597a355
+pair-second-questions,two M3 Ultra,release,second,stop string,stop-0,sampled,1,11,110,stop,48.60,47.53,2.243,2.293,0.034,0.056,yes,28d2a6e4fd3ce2437372,28d2a6e4fd3ce2437372
+pair-second-questions,two M3 Ultra,release,second,stop string,after-stop-0,sampled,1,14,117,stop,48.92,65.37,2.371,1.774,0.043,0.067,yes,aae605cbcbd3efd9d19a,aae605cbcbd3efd9d19a
+pair-second-questions,two M3 Ultra,release,second,stop string,stop-1,greedy,1,22,1,stop,,,0.000,0.000,0.000,0.000,yes,ed0167440b3a1045b044,ed0167440b3a1045b044
+pair-second-questions,two M3 Ultra,release,second,stop string,after-stop-1,sampled,1,14,160,length,48.56,69.18,3.274,2.298,0.042,0.075,yes,4e6ff52399aa49283b76,4e6ff52399aa49283b76
+pair-second-questions,two M3 Ultra,release,second,stop string,stop-2,sampled,1,19,13,stop,53.68,59.15,0.224,0.203,0.022,0.060,yes,bede2d32b6e2604ebe64,bede2d32b6e2604ebe64
+pair-second-questions,two M3 Ultra,release,second,stop string,after-stop-2,sampled,1,14,160,length,48.43,73.75,3.283,2.156,0.043,0.076,yes,228de6278f76f278a8f5,228de6278f76f278a8f5
+pair-second-questions,two M3 Ultra,release,second,stop string,stop-3,greedy,1,20,27,stop,50.51,75.35,0.515,0.345,0.047,0.064,yes,6a84253ebf241220bbb9,6a84253ebf241220bbb9
+pair-second-questions,two M3 Ultra,release,second,stop string,after-stop-3,sampled,1,14,160,length,48.25,64.62,3.295,2.461,0.400,0.067,yes,d276e748e9899dbed601,d276e748e9899dbed601
+pair-second-questions,two M3 Ultra,release,second,tool call,tools-read,sampled,1,,,tool call,,,1.026,0.519,0.797,0.331,yes,305c2fa1ad9224945c52,305c2fa1ad9224945c52
+pair-second-questions,two M3 Ultra,release,second,tool call,tools-write,sampled,1,,,tool call,,,8.150,3.912,5.468,2.118,yes,5550ef86da7c48b382f1,5550ef86da7c48b382f1
+pair-second-questions,two M3 Ultra,release,second,tool call,tools-command,greedy,1,,,tool call,,,1.239,0.661,1.239,0.661,yes,271c975860f8ebd6cb57,271c975860f8ebd6cb57
+pair-second-questions,two M3 Ultra,release,second,tool call,tools-answer,sampled,1,,,tool call,,,2.954,1.533,2.145,0.872,yes,2adc37310048bad7beb2,2adc37310048bad7beb2
+pair-second-questions,two M3 Ultra,release,second,picture,picture-chart-g,greedy,1,235,19,stop,51.18,65.43,0.352,0.275,0.029,0.048,yes,c1839cd3e6e9dfdb2ed1,c1839cd3e6e9dfdb2ed1
+pair-second-questions,two M3 Ultra,release,second,picture,picture-chart-t,sampled,1,261,900,length,47.50,89.18,18.927,10.080,0.053,0.418,yes,42cdee3ade487461b276,42cdee3ade487461b276
+pair-second-questions,two M3 Ultra,release,second,picture,picture-two,sampled,1,410,230,stop,47.84,81.70,4.787,2.803,0.033,0.076,yes,f28c99f44c53dd5a3e1a,f28c99f44c53dd5a3e1a
+pair-second-questions,two M3 Ultra,release,second,picture,picture-later,sampled,1,264,232,stop,48.02,84.55,4.811,2.732,0.043,0.052,yes,c1c2b91f265717724aaf,c1c2b91f265717724aaf
+pair-second-long,two M3 Ultra,release,second,four turns,turns-601-1,sampled,1,27,698,stop,47.75,87.97,14.598,7.923,0.042,0.462,yes,121ad09938f3d6bde96e,121ad09938f3d6bde96e
+pair-second-long,two M3 Ultra,release,second,four turns,turns-601-2,sampled,1,740,900,length,47.21,93.07,19.044,9.659,0.353,0.070,yes,fd3df837d8572ced0be5,fd3df837d8572ced0be5
+pair-second-long,two M3 Ultra,release,second,four turns,turns-601-3,sampled,1,1651,900,length,47.45,105.40,18.945,8.529,0.162,0.344,yes,7c51c190e527265be2e1,7c51c190e527265be2e1
+pair-second-long,two M3 Ultra,release,second,four turns,turns-601-4,sampled,1,2563,213,stop,47.53,75.94,4.460,2.792,0.037,0.051,yes,25b0171fa82f8e7c434e,25b0171fa82f8e7c434e
+pair-second-long,two M3 Ultra,release,second,four turns,turns-602-1,sampled,1,45,900,length,47.66,48.60,18.862,18.498,0.380,0.292,yes,e78d4e77d7dc5d5edbe7,e78d4e77d7dc5d5edbe7
+pair-second-long,two M3 Ultra,release,second,four turns,turns-602-2,sampled,1,58,900,length,47.56,58.88,18.901,15.268,0.044,0.296,yes,407741fdc7e025483613,407741fdc7e025483613
+pair-second-long,two M3 Ultra,release,second,four turns,turns-602-3,sampled,1,69,900,length,47.00,63.01,19.129,14.267,0.389,0.070,yes,78397ff27fff6a06a9cf,78397ff27fff6a06a9cf
+pair-second-long,two M3 Ultra,release,second,four turns,turns-602-4,sampled,1,90,900,length,47.25,57.59,19.026,15.611,0.309,0.072,yes,b90ee8badb2503676466,b90ee8badb2503676466
+pair-second-long,two M3 Ultra,release,second,long chat,report-300000-g,greedy,1,300205,1000,length,43.13,60.33,23.163,16.560,0.415,0.268,yes,89d670faf307ec772c5d,89d670faf307ec772c5d
+pair-second-long,two M3 Ultra,release,second,long chat,report-300000-t,sampled,1,300205,1000,length,43.18,71.64,23.138,13.946,0.322,0.072,yes,9967da4f93f6c4766e84,9967da4f93f6c4766e84
+pair-second-long,two M3 Ultra,release,second,long chat,report-1047300-g,greedy,1,1047736,1000,length,38.54,55.64,25.920,17.954,0.274,0.376,yes,71e16ef72908f29e1e57,71e16ef72908f29e1e57
+pair-second-long,two M3 Ultra,release,second,long chat,report-1047300-t,sampled,1,1047736,1000,length,38.22,52.55,26.141,19.011,0.421,0.316,yes,b1ad1b686cbc68a0a0c3,b1ad1b686cbc68a0a0c3
+pair-third-questions,two M3 Ultra,release,third,code,cache-g,greedy,1,37,951,stop,48.43,115.87,19.614,8.199,0.324,0.056,yes,b9ae2d66a50c7be2a064,b9ae2d66a50c7be2a064
+pair-third-questions,two M3 Ultra,release,third,thinking,ferry-g,greedy,1,86,1000,length,48.29,82.41,20.690,12.122,0.052,0.060,yes,afa3caeb3a97a3268421,afa3caeb3a97a3268421
+pair-third-questions,two M3 Ultra,release,third,stories,lighthouse-g,greedy,1,23,601,stop,48.58,57.72,12.350,10.395,0.053,0.350,yes,40073ffd8b4816956141,40073ffd8b4816956141
+pair-third-questions,two M3 Ultra,release,third,lists,table-g,greedy,1,33,641,stop,48.53,67.33,13.187,9.505,0.145,0.143,yes,3df47256a0adb29869ce,3df47256a0adb29869ce
+pair-third-questions,two M3 Ultra,release,third,copy,rename-g,greedy,1,210,264,stop,48.82,123.85,5.388,2.124,0.041,0.046,yes,af133ce76bf7b0e4d0d7,af133ce76bf7b0e4d0d7
+pair-third-questions,two M3 Ultra,release,third,code,json-g,greedy,1,36,636,stop,48.63,106.73,13.057,5.949,0.043,0.274,yes,5cf744e93e83ffa57fa5,5cf744e93e83ffa57fa5
+pair-third-questions,two M3 Ultra,release,third,languages,dutch-g,greedy,1,33,561,stop,48.45,61.10,11.558,9.165,0.031,0.053,yes,fa5c6e999b05f2c0b5f8,fa5c6e999b05f2c0b5f8
+pair-third-questions,two M3 Ultra,release,third,thinking,bug-g,greedy,1,99,868,stop,48.24,83.59,17.973,10.373,0.050,0.057,yes,ec920df482268bf68c32,ec920df482268bf68c32
+pair-third-questions,two M3 Ultra,release,third,thinking,coins-1,sampled,1,59,1200,length,48.03,87.88,24.962,13.644,0.047,0.339,yes,67bd238693770867f34d,67bd238693770867f34d
+pair-third-questions,two M3 Ultra,release,third,code,parser-2,sampled,1,36,1500,length,47.91,111.35,31.285,13.462,0.354,0.056,yes,199367e1065673fde088,199367e1065673fde088
+pair-third-questions,two M3 Ultra,release,third,stories,market-3,sampled,1,22,377,stop,48.73,60.53,7.716,6.211,0.031,0.040,yes,031f4109e79babeaf8af,031f4109e79babeaf8af
+pair-third-questions,two M3 Ultra,release,third,thinking,schedule-4,sampled,1,76,1500,length,47.96,68.52,31.255,21.876,0.355,0.071,yes,9c4a427e066fc66365b3,9c4a427e066fc66365b3
+pair-third-questions,two M3 Ultra,release,third,lists,packing-5,sampled,1,32,900,length,47.72,78.51,18.840,11.451,0.053,0.056,yes,a7a72859c62081d90366,a7a72859c62081d90366
+pair-third-questions,two M3 Ultra,release,third,code,sql-6,sampled,1,32,1149,stop,47.92,94.22,23.957,12.184,0.344,0.061,yes,262db5f614ee3abb2020,262db5f614ee3abb2020
+pair-third-questions,two M3 Ultra,release,third,thinking,essay-7,sampled,1,51,1500,length,47.96,60.19,31.256,24.906,0.365,0.135,yes,982586527b24fd8973f8,982586527b24fd8973f8
+pair-third-questions,two M3 Ultra,release,third,languages,spanish-8,sampled,1,23,800,length,48.21,82.81,16.572,9.649,0.057,0.176,yes,a571f124e0c29b11a3c9,a571f124e0c29b11a3c9
+pair-third-questions,two M3 Ultra,release,third,code,typescript-9,sampled,1,30,1200,length,47.72,93.19,25.127,12.866,0.045,0.378,yes,89f41f2f3fbc50e34194,89f41f2f3fbc50e34194
+pair-third-questions,two M3 Ultra,release,third,stories,letter-10,sampled,1,29,381,stop,48.72,71.26,7.800,5.333,0.026,0.056,yes,52ca9cac68795eedc2ee,52ca9cac68795eedc2ee
+pair-third-questions,two M3 Ultra,release,third,thinking,primes-11,sampled,1,47,954,stop,48.13,82.52,19.803,11.549,0.366,0.060,yes,0b1b9d604a2537f5752a,0b1b9d604a2537f5752a
+pair-third-questions,two M3 Ultra,release,third,lists,quiz-12,sampled,1,27,469,stop,48.48,100.28,9.653,4.667,0.041,0.052,yes,64a9daf7b7d73ae99a7c,64a9daf7b7d73ae99a7c
+pair-third-questions,two M3 Ultra,release,third,copy,extend-13,sampled,1,195,211,stop,48.63,130.38,4.318,1.611,0.043,0.047,yes,53462345a54c71fcecd6,53462345a54c71fcecd6
+pair-third-questions,two M3 Ultra,release,third,code,rust-14,sampled,1,31,1060,stop,48.09,99.68,22.019,10.624,0.043,0.385,yes,e662434d2f7b8974d551,e662434d2f7b8974d551
+pair-third-questions,two M3 Ultra,release,third,thinking,weights-15,sampled,1,57,2000,length,47.90,82.16,41.732,24.330,0.369,0.061,yes,6355bd085f765295a97c,6355bd085f765295a97c
+pair-third-questions,two M3 Ultra,release,third,stories,penalty-16,sampled,1,20,194,stop,48.94,49.29,3.943,3.916,0.026,0.027,yes,43050fdb1c34e2e881c4,43050fdb1c34e2e881c4
+pair-third-long,two M3 Ultra,release,third,long chat,report-300000-g,greedy,1,300205,1000,length,44.02,66.35,22.692,15.057,0.055,0.344,yes,89d670faf307ec772c5d,89d670faf307ec772c5d
+pair-third-long,two M3 Ultra,release,third,long chat,report-300000-t,sampled,1,300205,1000,length,43.84,74.17,22.786,13.470,0.364,0.086,yes,9967da4f93f6c4766e84,9967da4f93f6c4766e84
+pair-third-long,two M3 Ultra,release,third,long chat,report-1047300-g,greedy,1,1047736,1000,length,38.49,56.27,25.953,17.754,0.157,0.170,yes,71e16ef72908f29e1e57,71e16ef72908f29e1e57
+pair-third-long,two M3 Ultra,release,third,long chat,report-1047300-t,sampled,1,1047736,1000,length,38.34,54.41,26.054,18.360,0.157,0.378,yes,b1ad1b686cbc68a0a0c3,b1ad1b686cbc68a0a0c3
+pair-third-derisked,two M3 Ultra,DERISKED,third,code,cache-g,greedy,1,37,897,stop,47.86,109.24,18.722,8.202,0.309,0.057,yes,8f0b7cdc1e58a8d4013b,8f0b7cdc1e58a8d4013b
+pair-third-derisked,two M3 Ultra,DERISKED,third,thinking,ferry-g,greedy,1,86,1000,length,47.45,76.37,21.053,13.081,0.388,0.054,yes,5a032804ade4d49014e2,5a032804ade4d49014e2
+pair-third-derisked,two M3 Ultra,DERISKED,third,stories,lighthouse-g,greedy,1,23,586,stop,12.11,57.28,48.296,10.213,0.403,0.052,yes,7c8200287dc7ca791d25,7c8200287dc7ca791d25
+pair-third-derisked,two M3 Ultra,DERISKED,third,code,parser-2,sampled,1,36,1500,length,47.68,101.51,31.440,14.767,0.316,0.376,yes,4682e3d0182361b1b8b3,4682e3d0182361b1b8b3
+pair-third-derisked,two M3 Ultra,DERISKED,third,stories,market-3,sampled,1,22,463,stop,48.16,60.22,9.594,7.672,0.028,0.042,yes,8f5c8fed7c642360b39d,8f5c8fed7c642360b39d
+pair-third-derisked,two M3 Ultra,DERISKED,third,thinking,essay-7,sampled,1,51,1500,length,47.66,62.12,31.451,24.131,0.303,0.385,yes,d4e1c2c73d2127ee7a76,d4e1c2c73d2127ee7a76
+pair-third-derisked,two M3 Ultra,DERISKED,third,languages,spanish-8,sampled,1,23,791,stop,48.02,80.20,16.451,9.851,0.301,0.049,yes,c91004792822821bd5fc,c91004792822821bd5fc
+pair-third-derisked,two M3 Ultra,DERISKED,third,picture,picture-chart-g,greedy,1,235,19,stop,52.27,85.61,0.344,0.210,0.023,0.048,yes,88a7fb8b353788bb1f85,88a7fb8b353788bb1f85
+pair-third-derisked,two M3 Ultra,DERISKED,third,picture,picture-chart-t,sampled,1,261,900,length,47.90,99.68,18.767,9.019,0.345,0.071,yes,72e3297c26c362820e11,72e3297c26c362820e11
+pair-third-derisked,two M3 Ultra,DERISKED,third,picture,picture-two,sampled,1,410,199,stop,48.63,87.98,4.072,2.250,0.044,0.049,yes,3eb808092fa4d99957a2,3eb808092fa4d99957a2
+pair-third-derisked,two M3 Ultra,DERISKED,third,picture,picture-later,sampled,1,264,239,stop,48.82,91.82,4.875,2.592,0.042,0.055,yes,ded40973b0b763776373,ded40973b0b763776373
+pair-repaired-questions,two M3 Ultra,release,third repaired,code,cache-g,greedy,1,37,951,stop,47.19,112.84,20.133,8.419,0.376,0.059,yes,b9ae2d66a50c7be2a064,b9ae2d66a50c7be2a064
+pair-repaired-questions,two M3 Ultra,release,third repaired,thinking,ferry-g,greedy,1,86,1000,length,47.56,81.29,21.005,12.290,0.048,0.317,yes,afa3caeb3a97a3268421,afa3caeb3a97a3268421
+pair-repaired-questions,two M3 Ultra,release,third repaired,stories,lighthouse-g,greedy,1,23,601,stop,48.02,56.93,12.494,10.540,0.382,0.051,yes,40073ffd8b4816956141,40073ffd8b4816956141
+pair-repaired-questions,two M3 Ultra,release,third repaired,lists,table-g,greedy,1,33,641,stop,47.30,66.24,13.531,9.662,0.046,0.060,yes,3df47256a0adb29869ce,3df47256a0adb29869ce
+pair-repaired-questions,two M3 Ultra,release,third repaired,languages,dutch-g,greedy,1,33,561,stop,48.17,59.88,11.625,9.351,0.033,0.311,yes,fa5c6e999b05f2c0b5f8,fa5c6e999b05f2c0b5f8
+pair-repaired-questions,two M3 Ultra,release,third repaired,code,parser-2,sampled,1,36,1500,length,47.63,110.28,31.470,13.593,0.362,0.055,yes,199367e1065673fde088,199367e1065673fde088
+pair-repaired-questions,two M3 Ultra,release,third repaired,thinking,essay-7,sampled,1,51,1500,length,47.77,59.82,31.377,25.059,0.044,0.341,yes,982586527b24fd8973f8,982586527b24fd8973f8
+pair-repaired-questions,two M3 Ultra,release,third repaired,languages,spanish-8,sampled,1,23,800,length,48.05,82.45,16.629,9.691,0.307,0.359,yes,a571f124e0c29b11a3c9,a571f124e0c29b11a3c9
+pair-repaired-in-use,two M3 Ultra,release,third repaired,code,cache-g,greedy,1,37,951,stop,47.96,112.75,19.810,8.426,0.374,0.060,yes,b9ae2d66a50c7be2a064,b9ae2d66a50c7be2a064
+pair-repaired-in-use,two M3 Ultra,release,third repaired,thinking,ferry-g,greedy,1,86,1000,length,47.73,82.10,20.932,12.168,0.053,0.060,yes,afa3caeb3a97a3268421,afa3caeb3a97a3268421
+pair-repaired-in-use,two M3 Ultra,release,third repaired,copy,rename-g,greedy,1,210,264,stop,48.62,122.86,5.409,2.141,0.336,0.048,yes,af133ce76bf7b0e4d0d7,af133ce76bf7b0e4d0d7
+pair-repaired-in-use,two M3 Ultra,release,third repaired,languages,dutch-g,greedy,1,33,561,stop,48.56,60.53,11.533,9.251,0.029,0.271,yes,fa5c6e999b05f2c0b5f8,fa5c6e999b05f2c0b5f8

@@ -1,0 +1,98 @@
+run,machine,build,version,chats_at_once,chats,turn,chat,kind,drawn,text_in_front,prompt_tokens,tokens,ended,plain_tok_s,together_tok_s,plain_all_write_s,together_all_write_s,same_words,plain_hash,together_hash
+m5-third-several,M5 Ultra,release,third,2,thinking a + thinking b,1,thinking a,thinking,sampled,0,57,719,stop,40.31,47.30,16.68,10.68,yes,5b7588644077084a2db8,5b7588644077084a2db8
+m5-third-several,M5 Ultra,release,third,2,thinking a + thinking b,1,thinking b,thinking,sampled,0,74,675,stop,40.39,63.10,16.68,10.68,yes,0dc0a1984e9eeee732ff,0dc0a1984e9eeee732ff
+m5-third-several,M5 Ultra,release,third,2,thinking a + thinking b,2,thinking a,thinking,sampled,0,57,900,length,40.07,49.33,10.53,6.49,yes,8f56c9326cf0a885946e,8f56c9326cf0a885946e
+m5-third-several,M5 Ultra,release,third,2,thinking a + thinking b,2,thinking b,thinking,sampled,0,74,429,stop,40.65,65.56,10.53,6.49,yes,c6c8965cf3e840806206,c6c8965cf3e840806206
+m5-third-several,M5 Ultra,release,third,2,text a + text b,1,text a,stories,sampled,0,22,539,stop,40.62,45.98,13.19,10.89,yes,74e0630bb0f907b32a51,74e0630bb0f907b32a51
+m5-third-several,M5 Ultra,release,third,2,text a + text b,1,text b,stories,sampled,0,21,546,stop,40.54,49.85,13.19,10.89,yes,f4373f3d96cdae811ca1,f4373f3d96cdae811ca1
+m5-third-several,M5 Ultra,release,third,2,text a + text b,2,text a,stories,sampled,0,22,465,stop,40.66,50.26,11.36,9.19,yes,21d067f906119d3f7696,21d067f906119d3f7696
+m5-third-several,M5 Ultra,release,third,2,text a + text b,2,text b,stories,sampled,0,21,583,stop,40.56,51.33,11.36,9.19,yes,682da1e13bedeab20a0f,682da1e13bedeab20a0f
+m5-third-several,M5 Ultra,release,third,2,code a + code b,1,code a,code,sampled,0,24,900,length,40.32,64.33,22.25,12.26,yes,0e4747983698db5b3a8a,0e4747983698db5b3a8a
+m5-third-several,M5 Ultra,release,third,2,code a + code b,1,code b,code,sampled,0,23,900,length,40.26,73.14,22.25,12.26,yes,98be056018a9b8dbd946,98be056018a9b8dbd946
+m5-third-several,M5 Ultra,release,third,2,code a + code b,2,code a,code,sampled,0,24,900,length,40.25,70.02,22.26,12.61,yes,73652909d8c82a6341ad,73652909d8c82a6341ad
+m5-third-several,M5 Ultra,release,third,2,code a + code b,2,code b,code,sampled,0,23,900,length,40.29,71.13,22.26,12.61,yes,176a7d7d1ba5a0dc2796,176a7d7d1ba5a0dc2796
+m5-third-several,M5 Ultra,release,third,2,code a + thinking c,1,code a,code,sampled,0,24,900,length,39.96,71.79,22.42,12.52,yes,5ea642420af297067cb3,5ea642420af297067cb3
+m5-third-several,M5 Ultra,release,third,2,code a + thinking c,1,thinking c,thinking,sampled,0,52,900,length,40.01,40.72,22.42,12.52,yes,55ce09f44e5fbc396729,55ce09f44e5fbc396729
+m5-third-several,M5 Ultra,release,third,2,code a + thinking c,2,code a,code,sampled,0,24,900,length,40.01,68.51,22.42,13.12,yes,3fb6d37d00abfd1163a2,3fb6d37d00abfd1163a2
+m5-third-several,M5 Ultra,release,third,2,code a + thinking c,2,thinking c,thinking,sampled,0,52,900,length,39.96,40.55,22.42,13.12,yes,2c3f61b930fd2ebfca16,2c3f61b930fd2ebfca16
+m5-third-several,M5 Ultra,release,third,3,thinking a + thinking b + thinking c,1,thinking a,thinking,sampled,0,57,900,length,33.77,34.46,11.47,7.32,yes,c7c64a06bf7525a6f892,c7c64a06bf7525a6f892
+m5-third-several,M5 Ultra,release,third,3,thinking a + thinking b + thinking c,1,thinking b,thinking,sampled,0,74,398,stop,34.22,53.90,11.47,7.32,yes,8262e537351dd627b8cb,8262e537351dd627b8cb
+m5-third-several,M5 Ultra,release,third,3,thinking a + thinking b + thinking c,1,thinking c,thinking,sampled,0,52,900,length,34.33,35.07,11.47,7.32,yes,dbcf1ad683a326556341,dbcf1ad683a326556341
+m5-third-several,M5 Ultra,release,third,3,thinking a + thinking b + thinking c,2,thinking a,thinking,sampled,0,57,900,length,34.24,37.85,13.87,9.78,yes,8666e9146e9a087c2144,8666e9146e9a087c2144
+m5-third-several,M5 Ultra,release,third,3,thinking a + thinking b + thinking c,2,thinking b,thinking,sampled,0,74,474,stop,33.77,47.87,13.87,9.78,yes,f0f25f9cb91614600e36,f0f25f9cb91614600e36
+m5-third-several,M5 Ultra,release,third,3,thinking a + thinking b + thinking c,2,thinking c,thinking,sampled,0,52,900,length,33.65,34.46,13.87,9.78,yes,7c3c296d3246eb6624fe,7c3c296d3246eb6624fe
+m5-third-several,M5 Ultra,release,third,3,code a + text a + thinking a,1,code a,code,sampled,0,24,900,length,33.46,51.74,15.88,17.00,yes,5ef7a3e4d70f30d06053,5ef7a3e4d70f30d06053
+m5-third-several,M5 Ultra,release,third,3,code a + text a + thinking a,1,text a,stories,sampled,0,22,534,stop,33.57,31.11,15.88,17.00,yes,6a37cbe83f5b1b28c959,6a37cbe83f5b1b28c959
+m5-third-several,M5 Ultra,release,third,3,code a + text a + thinking a,1,thinking a,thinking,sampled,0,57,900,length,33.67,33.16,15.88,17.00,yes,dc1b541303bbdb0d5ca7,dc1b541303bbdb0d5ca7
+m5-third-several,M5 Ultra,release,third,3,code a + text a + thinking a,2,code a,code,sampled,0,24,900,length,32.66,45.38,14.24,14.73,yes,ef4c7f2772d03010ca33,ef4c7f2772d03010ca33
+m5-third-several,M5 Ultra,release,third,3,code a + text a + thinking a,2,text a,stories,sampled,0,22,475,stop,33.14,32.17,14.24,14.73,yes,570b50fd423971c7791b,570b50fd423971c7791b
+m5-third-several,M5 Ultra,release,third,3,code a + text a + thinking a,2,thinking a,thinking,sampled,0,57,885,stop,32.42,32.54,14.24,14.73,yes,e1ca30ae1dc3167ee878,e1ca30ae1dc3167ee878
+m5-third-several,M5 Ultra,release,third,3,code a + code b + code c,1,code a,code,sampled,0,24,900,length,33.36,42.56,26.82,19.72,yes,c814439d10f4fc632814,c814439d10f4fc632814
+m5-third-several,M5 Ultra,release,third,3,code a + code b + code c,1,code b,code,sampled,0,23,900,length,33.35,45.37,26.82,19.72,yes,20f1fb99adc413c42ad6,20f1fb99adc413c42ad6
+m5-third-several,M5 Ultra,release,third,3,code a + code b + code c,1,code c,code,sampled,0,25,900,length,33.32,44.64,26.82,19.72,yes,443eec550101b4e70405,443eec550101b4e70405
+m5-third-several,M5 Ultra,release,third,3,code a + code b + code c,2,code a,code,sampled,0,24,900,length,33.17,39.08,26.95,19.42,yes,b6053f1041f54ab61da0,b6053f1041f54ab61da0
+m5-third-several,M5 Ultra,release,third,3,code a + code b + code c,2,code b,code,sampled,0,23,900,length,33.19,46.19,26.95,19.42,yes,0e981728c6772f57b6cd,0e981728c6772f57b6cd
+m5-third-several,M5 Ultra,release,third,3,code a + code b + code c,2,code c,code,sampled,0,25,900,length,33.16,45.61,26.95,19.42,yes,c02beee06875412aa3b1,c02beee06875412aa3b1
+m5-third-several-long,M5 Ultra,DERISKED,third,2,thinking a + thinking b,1,thinking a,thinking,sampled,150000,150265,535,stop,38.55,46.73,11.18,7.04,yes,c86809f55e892f36438b,c86809f55e892f36438b
+m5-third-several-long,M5 Ultra,DERISKED,third,2,thinking a + thinking b,1,thinking b,thinking,sampled,150000,150178,435,stop,38.82,61.66,11.18,7.04,yes,17c5a1e710331bd8c843,17c5a1e710331bd8c843
+m5-third-several-long,M5 Ultra,DERISKED,third,2,code a + code b,1,code a,code,sampled,150000,150232,900,length,38.69,62.00,23.18,14.10,yes,14012f2004f1db391519,14012f2004f1db391519
+m5-third-several-long,M5 Ultra,DERISKED,third,2,code a + code b,1,code b,code,sampled,150000,150127,900,length,38.64,63.59,23.18,14.10,yes,8e6f8c3b8fc92527f22b,8e6f8c3b8fc92527f22b
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,2,thinking a + thinking b,1,thinking a,thinking,sampled,0,57,868,stop,39.70,49.92,14.41,8.96,yes,8591bc73a066a4168fc6,8591bc73a066a4168fc6
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,2,thinking a + thinking b,1,thinking b,thinking,sampled,0,74,583,stop,40.38,64.91,14.41,8.96,yes,59c92afb05fef6fa0188,59c92afb05fef6fa0188
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,2,code a + code b,1,code a,code,sampled,0,24,900,length,40.28,69.35,22.24,12.93,yes,e34b16662e70ac3ee7aa,e34b16662e70ac3ee7aa
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,2,code a + code b,1,code b,code,sampled,0,23,900,length,40.32,68.59,22.24,12.93,yes,2b1e0e4f88898eed3fc3,2b1e0e4f88898eed3fc3
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,3,thinking a + thinking b + thinking c,1,thinking a,thinking,sampled,0,57,900,length,33.70,35.90,22.39,15.08,yes,b34b25dbe2eb54485f4c,b34b25dbe2eb54485f4c
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,3,thinking a + thinking b + thinking c,1,thinking b,thinking,sampled,0,74,764,stop,33.87,50.43,22.39,15.08,yes,80991ab256eb9c5f9517,80991ab256eb9c5f9517
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,3,thinking a + thinking b + thinking c,1,thinking c,thinking,sampled,0,52,900,length,33.83,34.30,22.39,15.08,yes,923dd4a8bcc1d4668294,923dd4a8bcc1d4668294
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,3,code a + text a + thinking a,1,code a,code,sampled,0,24,900,length,33.34,51.30,16.48,16.17,yes,93806e632ec945a7d80b,93806e632ec945a7d80b
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,3,code a + text a + thinking a,1,text a,stories,sampled,0,22,556,stop,33.55,34.08,16.48,16.17,yes,8604ed5dda856f4b8d0f,8604ed5dda856f4b8d0f
+m5-repaired-several,M5 Ultra,DERISKED,third repaired,3,code a + text a + thinking a,1,thinking a,thinking,sampled,0,57,900,length,33.40,38.01,16.48,16.17,yes,dc59462c76ad93287c0d,dc59462c76ad93287c0d
+pair-third-several,two M3 Ultra,release,third,2,thinking a + thinking b,1,thinking a,thinking,sampled,0,57,900,length,39.93,39.92,7.52,5.16,yes,9e20b1379453a4fe3146,9e20b1379453a4fe3146
+pair-third-several,two M3 Ultra,release,third,2,thinking a + thinking b,1,thinking b,thinking,sampled,0,74,305,stop,40.40,58.40,7.52,5.16,yes,1154e6cffb3f264882ed,1154e6cffb3f264882ed
+pair-third-several,two M3 Ultra,release,third,2,thinking a + thinking b,2,thinking a,thinking,sampled,0,57,900,length,39.95,43.87,8.27,5.64,yes,98cb67202f73d2e39b4b,98cb67202f73d2e39b4b
+pair-third-several,two M3 Ultra,release,third,2,thinking a + thinking b,2,thinking b,thinking,sampled,0,74,334,stop,40.25,58.99,8.27,5.64,yes,bf61d733909d51422dc6,bf61d733909d51422dc6
+pair-third-several,two M3 Ultra,release,third,2,text a + text b,1,text a,stories,sampled,0,22,466,stop,40.16,44.47,11.53,10.14,yes,a55b451a0e03e210d7d2,a55b451a0e03e210d7d2
+pair-third-several,two M3 Ultra,release,third,2,text a + text b,1,text b,stories,sampled,0,21,465,stop,40.07,45.55,11.53,10.14,yes,4b92b52631f858b457dc,4b92b52631f858b457dc
+pair-third-several,two M3 Ultra,release,third,2,text a + text b,2,text a,stories,sampled,0,22,394,stop,40.24,41.70,9.72,8.97,yes,18559f4a65369291e631,18559f4a65369291e631
+pair-third-several,two M3 Ultra,release,third,2,text a + text b,2,text b,stories,sampled,0,21,420,stop,40.14,46.73,9.72,8.97,yes,1120bb02a84f36372d35,1120bb02a84f36372d35
+pair-third-several,two M3 Ultra,release,third,2,code a + code b,1,code a,code,sampled,0,24,900,length,39.69,53.55,22.60,14.30,yes,918776155c43383cfdfe,918776155c43383cfdfe
+pair-third-several,two M3 Ultra,release,third,2,code a + code b,1,code b,code,sampled,0,23,900,length,39.64,62.88,22.60,14.30,yes,69cd8f0571f859ed31f0,69cd8f0571f859ed31f0
+pair-third-several,two M3 Ultra,release,third,2,code a + code b,2,code a,code,sampled,0,24,900,length,39.76,52.04,22.56,14.46,yes,3c8f2d3f997794fc045c,3c8f2d3f997794fc045c
+pair-third-several,two M3 Ultra,release,third,2,code a + code b,2,code b,code,sampled,0,23,900,length,39.71,62.15,22.56,14.46,yes,916f20614fc889f87809,916f20614fc889f87809
+pair-third-several,two M3 Ultra,release,third,2,code a + thinking c,1,code a,code,sampled,0,24,900,length,39.54,66.73,22.68,13.44,yes,1e9bce9b72437bb3aaf8,1e9bce9b72437bb3aaf8
+pair-third-several,two M3 Ultra,release,third,2,code a + thinking c,1,thinking c,thinking,sampled,0,52,900,length,39.50,34.74,22.68,13.44,yes,c8517c9fd12723c1749e,c8517c9fd12723c1749e
+pair-third-several,two M3 Ultra,release,third,2,code a + thinking c,2,code a,code,sampled,0,24,900,length,39.57,65.91,22.67,13.61,yes,ffd84d6fb4bd55e1e6d0,ffd84d6fb4bd55e1e6d0
+pair-third-several,two M3 Ultra,release,third,2,code a + thinking c,2,thinking c,thinking,sampled,0,52,900,length,39.52,37.74,22.67,13.61,yes,38f9ac199dba797fb447,38f9ac199dba797fb447
+pair-third-several,two M3 Ultra,release,third,3,thinking a + thinking b + thinking c,1,thinking a,thinking,sampled,0,57,900,length,34.14,33.09,12.56,11.61,yes,0179c025d444694cd67b,0179c025d444694cd67b
+pair-third-several,two M3 Ultra,release,third,3,thinking a + thinking b + thinking c,1,thinking b,thinking,sampled,0,74,433,stop,34.30,36.99,12.56,11.61,yes,35cc2e4f6d24cb94cd62,35cc2e4f6d24cb94cd62
+pair-third-several,two M3 Ultra,release,third,3,thinking a + thinking b + thinking c,1,thinking c,thinking,sampled,0,52,900,length,34.23,31.55,12.56,11.61,yes,20f276aa394de37c3d2e,20f276aa394de37c3d2e
+pair-third-several,two M3 Ultra,release,third,3,thinking a + thinking b + thinking c,2,thinking a,thinking,sampled,0,57,900,length,33.44,32.31,15.79,13.86,yes,d9c41f90b810209e1c4c,d9c41f90b810209e1c4c
+pair-third-several,two M3 Ultra,release,third,3,thinking a + thinking b + thinking c,2,thinking b,thinking,sampled,0,74,539,stop,33.91,38.63,15.79,13.86,yes,5e82e72e30d8f14ea360,5e82e72e30d8f14ea360
+pair-third-several,two M3 Ultra,release,third,3,thinking a + thinking b + thinking c,2,thinking c,thinking,sampled,0,52,900,length,33.86,31.19,15.79,13.86,yes,7c61f912ec40fd020e10,7c61f912ec40fd020e10
+pair-third-several,two M3 Ultra,release,third,3,code a + text a + thinking a,1,code a,code,sampled,0,24,900,length,33.53,38.35,15.27,16.63,yes,a37219acc23635e10d6c,a37219acc23635e10d6c
+pair-third-several,two M3 Ultra,release,third,3,code a + text a + thinking a,1,text a,stories,sampled,0,22,518,stop,33.60,30.96,15.27,16.63,yes,00393b9af9516a93e5ec,00393b9af9516a93e5ec
+pair-third-several,two M3 Ultra,release,third,3,code a + text a + thinking a,1,thinking a,thinking,sampled,0,57,900,length,33.39,31.67,15.27,16.63,yes,c8183fa55d8596c467f1,c8183fa55d8596c467f1
+pair-third-several,two M3 Ultra,release,third,3,code a + text a + thinking a,2,code a,code,sampled,0,24,900,length,33.20,38.20,14.45,15.72,yes,eeb1e43d492ef557e73b,eeb1e43d492ef557e73b
+pair-third-several,two M3 Ultra,release,third,3,code a + text a + thinking a,2,text a,stories,sampled,0,22,487,stop,33.35,30.93,14.45,15.72,yes,1c5c6abf338fe9d41f83,1c5c6abf338fe9d41f83
+pair-third-several,two M3 Ultra,release,third,3,code a + text a + thinking a,2,thinking a,thinking,sampled,0,57,900,length,32.66,31.82,14.45,15.72,yes,3c5ff093ef546b7a7e3c,3c5ff093ef546b7a7e3c
+pair-third-several,two M3 Ultra,release,third,3,code a + code b + code c,1,code a,code,sampled,0,24,900,length,33.75,38.93,26.51,21.49,yes,71bb814aee6407b713e8,71bb814aee6407b713e8
+pair-third-several,two M3 Ultra,release,third,3,code a + code b + code c,1,code b,code,sampled,0,23,900,length,33.75,41.74,26.51,21.49,yes,1fb076cf2dcae7c62ffc,1fb076cf2dcae7c62ffc
+pair-third-several,two M3 Ultra,release,third,3,code a + code b + code c,1,code c,code,sampled,0,25,900,length,33.71,36.51,26.51,21.49,yes,b493a7af4d257092765f,b493a7af4d257092765f
+pair-third-several,two M3 Ultra,release,third,3,code a + code b + code c,2,code a,code,sampled,0,24,900,length,33.92,37.48,26.38,21.09,yes,a73480487c775178578b,a73480487c775178578b
+pair-third-several,two M3 Ultra,release,third,3,code a + code b + code c,2,code b,code,sampled,0,23,900,length,33.92,42.51,26.38,21.09,yes,12371a3aed328fbd0eb5,12371a3aed328fbd0eb5
+pair-third-several,two M3 Ultra,release,third,3,code a + code b + code c,2,code c,code,sampled,0,25,900,length,33.88,39.78,26.38,21.09,yes,088c8637cc90fa7198de,088c8637cc90fa7198de
+pair-third-several-long,two M3 Ultra,release,third,2,thinking a + thinking b,1,thinking a,thinking,sampled,150000,150265,372,stop,36.11,40.84,8.82,6.26,yes,30b0b567742b1ee2dfa8,30b0b567742b1ee2dfa8
+pair-third-several-long,two M3 Ultra,release,third,2,thinking a + thinking b,1,thinking b,thinking,sampled,150000,150178,321,stop,36.27,50.76,8.82,6.26,yes,c37074d4de3c58eb14ab,c37074d4de3c58eb14ab
+pair-third-several-long,two M3 Ultra,release,third,2,code a + code b,1,code a,code,sampled,150000,150232,900,length,35.68,48.63,25.14,15.37,yes,7f8ea393b6a1ae4af96d,7f8ea393b6a1ae4af96d
+pair-third-several-long,two M3 Ultra,release,third,2,code a + code b,1,code b,code,sampled,150000,150127,900,length,35.63,58.50,25.14,15.37,yes,2f69ff12f3dd3b1b25e1,2f69ff12f3dd3b1b25e1
+pair-repaired-several,two M3 Ultra,release,third repaired,2,thinking a + thinking b,1,thinking a,thinking,sampled,0,57,900,length,39.51,37.48,7.60,5.22,yes,9e20b1379453a4fe3146,9e20b1379453a4fe3146
+pair-repaired-several,two M3 Ultra,release,third repaired,2,thinking a + thinking b,1,thinking b,thinking,sampled,0,74,305,stop,39.97,58.20,7.60,5.22,yes,1154e6cffb3f264882ed,1154e6cffb3f264882ed
+pair-repaired-several,two M3 Ultra,release,third repaired,2,text a + text b,1,text a,stories,sampled,0,22,466,stop,39.45,44.16,11.74,10.42,yes,a55b451a0e03e210d7d2,a55b451a0e03e210d7d2
+pair-repaired-several,two M3 Ultra,release,third repaired,2,text a + text b,1,text b,stories,sampled,0,21,465,stop,39.37,44.54,11.74,10.42,yes,4b92b52631f858b457dc,4b92b52631f858b457dc
+pair-repaired-several,two M3 Ultra,release,third repaired,2,code a + code b,1,code a,code,sampled,0,24,900,length,39.20,51.89,22.85,14.75,yes,918776155c43383cfdfe,918776155c43383cfdfe
+pair-repaired-several,two M3 Ultra,release,third repaired,2,code a + code b,1,code b,code,sampled,0,23,900,length,39.24,60.93,22.85,14.75,yes,69cd8f0571f859ed31f0,69cd8f0571f859ed31f0
+pair-repaired-several,two M3 Ultra,release,third repaired,2,code a + thinking c,1,code a,code,sampled,0,24,900,length,38.75,65.63,23.12,13.70,yes,1e9bce9b72437bb3aaf8,1e9bce9b72437bb3aaf8
+pair-repaired-several,two M3 Ultra,release,third repaired,2,code a + thinking c,1,thinking c,thinking,sampled,0,52,900,length,38.79,34.53,23.12,13.70,yes,c8517c9fd12723c1749e,c8517c9fd12723c1749e
+pair-repaired-several,two M3 Ultra,release,third repaired,3,code a + text a + thinking a,1,code a,code,sampled,0,24,900,length,33.15,33.63,15.44,15.37,yes,a37219acc23635e10d6c,a37219acc23635e10d6c
+pair-repaired-several,two M3 Ultra,release,third repaired,3,code a + text a + thinking a,1,text a,stories,sampled,0,22,518,stop,33.22,33.63,15.44,15.37,yes,00393b9af9516a93e5ec,00393b9af9516a93e5ec
+pair-repaired-several,two M3 Ultra,release,third repaired,3,code a + text a + thinking a,1,thinking a,thinking,sampled,0,57,900,length,33.02,33.37,15.44,15.37,yes,c8183fa55d8596c467f1,c8183fa55d8596c467f1

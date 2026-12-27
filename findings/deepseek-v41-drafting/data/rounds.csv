@@ -1,0 +1,562 @@
+run,machine,build,version,chats_at_once,stretch,question,rows_in_the_check,rounds,right_drafts_a_round,ms_a_round
+m5-third-questions,M5 Ultra,release,third,1,1,cache-g,2,10,0.30,26.8
+m5-third-questions,M5 Ultra,release,third,1,1,cache-g,3,6,1.00,30.7
+m5-third-questions,M5 Ultra,release,third,1,1,cache-g,4,16,2.19,32.9
+m5-third-questions,M5 Ultra,release,third,1,1,cache-g,5,8,3.75,35.7
+m5-third-questions,M5 Ultra,release,third,1,1,cache-g,6,163,4.74,39.9
+m5-third-questions,M5 Ultra,release,third,1,2,ferry-g,2,110,0.52,26.6
+m5-third-questions,M5 Ultra,release,third,1,2,ferry-g,3,47,1.32,30.2
+m5-third-questions,M5 Ultra,release,third,1,2,ferry-g,4,53,2.06,33.3
+m5-third-questions,M5 Ultra,release,third,1,2,ferry-g,5,56,3.00,36.4
+m5-third-questions,M5 Ultra,release,third,1,2,ferry-g,6,61,4.44,39.4
+m5-third-questions,M5 Ultra,release,third,1,3,lighthouse-g,2,161,0.51,26.3
+m5-third-questions,M5 Ultra,release,third,1,3,lighthouse-g,3,81,1.23,29.2
+m5-third-questions,M5 Ultra,release,third,1,3,lighthouse-g,4,72,1.90,32.3
+m5-third-questions,M5 Ultra,release,third,1,3,lighthouse-g,5,18,2.67,35.2
+m5-third-questions,M5 Ultra,release,third,1,3,lighthouse-g,6,3,1.67,40.5
+m5-third-questions,M5 Ultra,release,third,1,4,table-g,2,116,0.37,26.2
+m5-third-questions,M5 Ultra,release,third,1,4,table-g,3,57,1.25,29.6
+m5-third-questions,M5 Ultra,release,third,1,4,table-g,4,45,1.84,32.4
+m5-third-questions,M5 Ultra,release,third,1,4,table-g,5,20,2.90,35.5
+m5-third-questions,M5 Ultra,release,third,1,4,table-g,6,23,2.57,38.6
+m5-third-questions,M5 Ultra,release,third,1,5,rename-g,4,1,2.00,31.6
+m5-third-questions,M5 Ultra,release,third,1,5,rename-g,5,4,3.50,34.8
+m5-third-questions,M5 Ultra,release,third,1,5,rename-g,6,42,4.79,40.0
+m5-third-questions,M5 Ultra,release,third,1,6,json-g,2,25,0.32,26.2
+m5-third-questions,M5 Ultra,release,third,1,6,json-g,3,4,1.00,29.2
+m5-third-questions,M5 Ultra,release,third,1,6,json-g,4,12,2.25,31.8
+m5-third-questions,M5 Ultra,release,third,1,6,json-g,5,12,3.75,34.2
+m5-third-questions,M5 Ultra,release,third,1,6,json-g,6,92,4.49,38.9
+m5-third-questions,M5 Ultra,release,third,1,7,dutch-g,2,116,0.38,25.9
+m5-third-questions,M5 Ultra,release,third,1,7,dutch-g,3,61,1.16,28.7
+m5-third-questions,M5 Ultra,release,third,1,7,dutch-g,4,43,1.86,31.3
+m5-third-questions,M5 Ultra,release,third,1,7,dutch-g,5,13,2.62,34.5
+m5-third-questions,M5 Ultra,release,third,1,7,dutch-g,6,2,3.00,38.0
+m5-third-questions,M5 Ultra,release,third,1,8,bug-g,2,74,0.47,26.6
+m5-third-questions,M5 Ultra,release,third,1,8,bug-g,3,52,1.35,30.1
+m5-third-questions,M5 Ultra,release,third,1,8,bug-g,4,69,2.13,33.3
+m5-third-questions,M5 Ultra,release,third,1,8,bug-g,5,37,2.81,36.5
+m5-third-questions,M5 Ultra,release,third,1,8,bug-g,6,102,4.38,40.4
+m5-third-questions,M5 Ultra,release,third,1,9,coins-1,2,52,0.46,26.6
+m5-third-questions,M5 Ultra,release,third,1,9,coins-1,3,28,1.39,29.8
+m5-third-questions,M5 Ultra,release,third,1,9,coins-1,4,31,1.94,32.3
+m5-third-questions,M5 Ultra,release,third,1,9,coins-1,5,20,2.95,35.6
+m5-third-questions,M5 Ultra,release,third,1,9,coins-1,6,65,4.66,39.0
+m5-third-questions,M5 Ultra,release,third,1,10,parser-2,2,22,0.55,26.7
+m5-third-questions,M5 Ultra,release,third,1,10,parser-2,3,29,1.03,30.0
+m5-third-questions,M5 Ultra,release,third,1,10,parser-2,4,40,2.15,32.9
+m5-third-questions,M5 Ultra,release,third,1,10,parser-2,5,42,2.88,36.1
+m5-third-questions,M5 Ultra,release,third,1,10,parser-2,6,195,4.63,39.5
+m5-third-questions,M5 Ultra,release,third,1,11,market-3,2,164,0.46,26.2
+m5-third-questions,M5 Ultra,release,third,1,11,market-3,3,61,1.33,29.3
+m5-third-questions,M5 Ultra,release,third,1,11,market-3,4,36,1.97,31.9
+m5-third-questions,M5 Ultra,release,third,1,11,market-3,5,3,3.00,36.7
+m5-third-questions,M5 Ultra,release,third,1,12,schedule-4,2,322,0.44,27.2
+m5-third-questions,M5 Ultra,release,third,1,12,schedule-4,3,172,1.19,30.9
+m5-third-questions,M5 Ultra,release,third,1,12,schedule-4,4,108,1.95,34.4
+m5-third-questions,M5 Ultra,release,third,1,12,schedule-4,5,45,2.82,37.9
+m5-third-questions,M5 Ultra,release,third,1,12,schedule-4,6,31,4.26,40.8
+m5-third-questions,M5 Ultra,release,third,1,13,packing-5,2,72,0.43,28.2
+m5-third-questions,M5 Ultra,release,third,1,13,packing-5,3,38,1.39,31.9
+m5-third-questions,M5 Ultra,release,third,1,13,packing-5,4,73,1.95,35.4
+m5-third-questions,M5 Ultra,release,third,1,13,packing-5,5,45,3.20,39.5
+m5-third-questions,M5 Ultra,release,third,1,13,packing-5,6,58,4.21,43.2
+m5-third-questions,M5 Ultra,release,third,1,14,sql-6,2,28,0.43,26.7
+m5-third-questions,M5 Ultra,release,third,1,14,sql-6,3,25,1.12,29.7
+m5-third-questions,M5 Ultra,release,third,1,14,sql-6,4,24,2.29,32.9
+m5-third-questions,M5 Ultra,release,third,1,14,sql-6,5,27,3.30,36.2
+m5-third-questions,M5 Ultra,release,third,1,14,sql-6,6,145,4.26,39.8
+m5-third-questions,M5 Ultra,release,third,1,15,essay-7,2,510,0.45,26.7
+m5-third-questions,M5 Ultra,release,third,1,15,essay-7,3,176,1.20,30.0
+m5-third-questions,M5 Ultra,release,third,1,15,essay-7,4,81,2.01,33.3
+m5-third-questions,M5 Ultra,release,third,1,15,essay-7,5,16,2.88,37.3
+m5-third-questions,M5 Ultra,release,third,1,15,essay-7,6,13,4.38,40.0
+m5-third-questions,M5 Ultra,release,third,1,16,spanish-8,2,57,0.54,25.9
+m5-third-questions,M5 Ultra,release,third,1,16,spanish-8,3,38,1.26,28.8
+m5-third-questions,M5 Ultra,release,third,1,16,spanish-8,4,63,1.90,31.7
+m5-third-questions,M5 Ultra,release,third,1,16,spanish-8,5,42,3.02,34.5
+m5-third-questions,M5 Ultra,release,third,1,16,spanish-8,6,41,3.78,37.7
+m5-third-questions,M5 Ultra,release,third,1,17,typescript-9,2,30,0.40,28.0
+m5-third-questions,M5 Ultra,release,third,1,17,typescript-9,3,24,1.21,31.8
+m5-third-questions,M5 Ultra,release,third,1,17,typescript-9,4,47,2.13,34.7
+m5-third-questions,M5 Ultra,release,third,1,17,typescript-9,5,32,3.06,39.2
+m5-third-questions,M5 Ultra,release,third,1,17,typescript-9,6,139,4.60,43.5
+m5-third-questions,M5 Ultra,release,third,1,18,letter-10,2,68,0.40,26.4
+m5-third-questions,M5 Ultra,release,third,1,18,letter-10,3,44,1.09,29.5
+m5-third-questions,M5 Ultra,release,third,1,18,letter-10,4,36,1.64,32.9
+m5-third-questions,M5 Ultra,release,third,1,18,letter-10,5,4,2.50,35.0
+m5-third-questions,M5 Ultra,release,third,1,18,letter-10,6,9,4.22,38.3
+m5-third-questions,M5 Ultra,release,third,1,19,primes-11,2,89,0.49,26.4
+m5-third-questions,M5 Ultra,release,third,1,19,primes-11,3,56,1.20,29.8
+m5-third-questions,M5 Ultra,release,third,1,19,primes-11,4,64,1.77,32.7
+m5-third-questions,M5 Ultra,release,third,1,19,primes-11,5,27,3.07,36.2
+m5-third-questions,M5 Ultra,release,third,1,19,primes-11,6,47,3.85,41.0
+m5-third-questions,M5 Ultra,release,third,1,20,quiz-12,2,4,0.00,26.5
+m5-third-questions,M5 Ultra,release,third,1,20,quiz-12,3,7,0.86,29.3
+m5-third-questions,M5 Ultra,release,third,1,20,quiz-12,4,21,1.81,32.2
+m5-third-questions,M5 Ultra,release,third,1,20,quiz-12,5,6,3.17,35.6
+m5-third-questions,M5 Ultra,release,third,1,20,quiz-12,6,63,4.30,39.6
+m5-third-questions,M5 Ultra,release,third,1,21,extend-13,5,1,4.00,38.7
+m5-third-questions,M5 Ultra,release,third,1,21,extend-13,6,35,4.89,43.2
+m5-third-questions,M5 Ultra,release,third,1,22,rust-14,2,31,0.52,27.7
+m5-third-questions,M5 Ultra,release,third,1,22,rust-14,3,28,1.46,31.0
+m5-third-questions,M5 Ultra,release,third,1,22,rust-14,4,41,1.68,34.7
+m5-third-questions,M5 Ultra,release,third,1,22,rust-14,5,34,2.82,38.0
+m5-third-questions,M5 Ultra,release,third,1,22,rust-14,6,84,4.58,40.7
+m5-third-questions,M5 Ultra,release,third,1,23,weights-15,2,234,0.43,27.8
+m5-third-questions,M5 Ultra,release,third,1,23,weights-15,3,122,1.24,31.9
+m5-third-questions,M5 Ultra,release,third,1,23,weights-15,4,150,2.07,35.6
+m5-third-questions,M5 Ultra,release,third,1,23,weights-15,5,70,3.04,39.4
+m5-third-questions,M5 Ultra,release,third,1,23,weights-15,6,125,4.18,42.3
+m5-third-long,M5 Ultra,release,third,1,1,report-300000-g,2,147,0.46,27.6
+m5-third-long,M5 Ultra,release,third,1,1,report-300000-g,3,81,1.23,31.3
+m5-third-long,M5 Ultra,release,third,1,1,report-300000-g,4,72,1.93,35.0
+m5-third-long,M5 Ultra,release,third,1,1,report-300000-g,5,39,3.00,38.8
+m5-third-long,M5 Ultra,release,third,1,1,report-300000-g,6,47,4.04,42.5
+m5-third-long,M5 Ultra,release,third,1,2,report-300000-t,2,225,0.58,27.6
+m5-third-long,M5 Ultra,release,third,1,2,report-300000-t,3,95,1.16,31.1
+m5-third-long,M5 Ultra,release,third,1,2,report-300000-t,4,74,2.20,34.8
+m5-third-long,M5 Ultra,release,third,1,2,report-300000-t,5,23,2.91,38.5
+m5-third-long,M5 Ultra,release,third,1,2,report-300000-t,6,22,3.86,42.2
+m5-third-long,M5 Ultra,release,third,1,1,report-1047300-g,2,148,0.64,28.4
+m5-third-long,M5 Ultra,release,third,1,1,report-1047300-g,3,61,1.51,32.3
+m5-third-long,M5 Ultra,release,third,1,1,report-1047300-g,4,53,1.85,36.3
+m5-third-long,M5 Ultra,release,third,1,1,report-1047300-g,5,32,3.38,40.2
+m5-third-long,M5 Ultra,release,third,1,1,report-1047300-g,6,27,4.41,44.5
+m5-third-long,M5 Ultra,release,third,1,2,report-1047300-t,2,121,0.61,28.5
+m5-third-long,M5 Ultra,release,third,1,2,report-1047300-t,3,34,1.24,32.6
+m5-third-long,M5 Ultra,release,third,1,2,report-1047300-t,4,36,2.11,36.5
+m5-third-long,M5 Ultra,release,third,1,2,report-1047300-t,5,23,3.57,40.6
+m5-third-long,M5 Ultra,release,third,1,2,report-1047300-t,6,60,4.77,44.8
+m5-third-come-and-go,M5 Ultra,release,third,2,1,,4,1,2.00,36.6
+m5-third-come-and-go,M5 Ultra,release,third,2,1,,7,6,1.83,46.5
+m5-third-come-and-go,M5 Ultra,release,third,2,2,,3,3,0.33,32.6
+m5-third-come-and-go,M5 Ultra,release,third,2,2,,4,4,1.00,35.9
+m5-third-come-and-go,M5 Ultra,release,third,2,2,,5,9,2.33,39.0
+m5-third-come-and-go,M5 Ultra,release,third,2,2,,6,3,3.33,42.4
+m5-third-come-and-go,M5 Ultra,release,third,2,2,,7,45,4.07,46.5
+m5-third-come-and-go,M5 Ultra,release,third,2,2,,8,42,5.05,51.3
+m5-third-come-and-go,M5 Ultra,release,third,2,3,,3,5,0.40,32.7
+m5-third-come-and-go,M5 Ultra,release,third,2,3,,4,2,1.00,36.2
+m5-third-come-and-go,M5 Ultra,release,third,2,3,,5,9,1.67,39.4
+m5-third-come-and-go,M5 Ultra,release,third,2,3,,6,3,2.67,43.3
+m5-third-come-and-go,M5 Ultra,release,third,2,3,,7,33,4.00,46.7
+m5-third-come-and-go,M5 Ultra,release,third,2,3,,8,48,5.25,51.1
+m5-third-come-and-go,M5 Ultra,release,third,2,4,,3,3,0.00,33.5
+m5-third-come-and-go,M5 Ultra,release,third,2,4,,4,1,2.00,35.8
+m5-third-come-and-go,M5 Ultra,release,third,2,4,,5,2,3.00,38.2
+m5-third-come-and-go,M5 Ultra,release,third,2,4,,7,1,3.00,43.5
+m5-third-come-and-go,M5 Ultra,release,third,2,5,,3,7,0.71,33.5
+m5-third-come-and-go,M5 Ultra,release,third,2,5,,4,10,1.70,37.0
+m5-third-come-and-go,M5 Ultra,release,third,2,5,,5,8,2.50,39.9
+m5-third-come-and-go,M5 Ultra,release,third,2,5,,6,3,2.67,43.0
+m5-third-come-and-go,M5 Ultra,release,third,2,5,,7,4,3.50,46.1
+m5-third-come-and-go,M5 Ultra,release,third,2,5,,8,3,5.00,51.2
+m5-third-come-and-go,M5 Ultra,release,third,2,6,,3,9,0.78,32.4
+m5-third-come-and-go,M5 Ultra,release,third,2,6,,4,8,1.12,35.8
+m5-third-come-and-go,M5 Ultra,release,third,2,6,,5,5,2.00,38.7
+m5-third-come-and-go,M5 Ultra,release,third,2,6,,6,3,2.33,40.5
+m5-third-come-and-go,M5 Ultra,release,third,2,6,,7,6,3.00,44.8
+m5-third-come-and-go,M5 Ultra,release,third,2,6,,8,2,4.00,49.1
+m5-third-come-and-go,M5 Ultra,release,third,2,7,,3,18,0.56,32.9
+m5-third-come-and-go,M5 Ultra,release,third,2,7,,4,31,1.42,35.6
+m5-third-come-and-go,M5 Ultra,release,third,2,7,,5,48,2.10,39.2
+m5-third-come-and-go,M5 Ultra,release,third,2,7,,6,11,2.00,42.2
+m5-third-come-and-go,M5 Ultra,release,third,2,7,,7,51,3.14,46.4
+m5-third-come-and-go,M5 Ultra,release,third,2,7,,8,29,5.41,50.6
+m5-third-come-and-go,M5 Ultra,release,third,3,1,,5,4,2.00,41.9
+m5-third-come-and-go,M5 Ultra,release,third,3,1,,6,2,3.00,47.0
+m5-third-come-and-go,M5 Ultra,release,third,3,1,,7,13,2.92,49.6
+m5-third-come-and-go,M5 Ultra,release,third,3,1,,8,22,4.05,53.0
+m5-third-come-and-go,M5 Ultra,release,third,3,2,,5,1,2.00,43.8
+m5-third-come-and-go,M5 Ultra,release,third,3,2,,7,9,2.56,49.1
+m5-third-come-and-go,M5 Ultra,release,third,3,2,,8,21,4.24,53.9
+m5-third-come-and-go,M5 Ultra,release,third,3,3,,4,4,0.25,38.6
+m5-third-come-and-go,M5 Ultra,release,third,3,3,,5,1,2.00,42.1
+m5-third-come-and-go,M5 Ultra,release,third,3,3,,6,1,3.00,53.7
+m5-third-come-and-go,M5 Ultra,release,third,3,3,,7,17,2.94,49.6
+m5-third-come-and-go,M5 Ultra,release,third,3,3,,8,31,4.55,54.1
+m5-third-several,M5 Ultra,release,third,2,1,,3,45,0.47,32.1
+m5-third-several,M5 Ultra,release,third,2,1,,4,41,1.29,35.7
+m5-third-several,M5 Ultra,release,third,2,1,,5,37,1.84,38.7
+m5-third-several,M5 Ultra,release,third,2,1,,6,13,2.38,42.1
+m5-third-several,M5 Ultra,release,third,2,1,,7,72,3.75,45.9
+m5-third-several,M5 Ultra,release,third,2,1,,8,46,5.09,50.3
+m5-third-several,M5 Ultra,release,third,2,2,,3,21,0.71,31.6
+m5-third-several,M5 Ultra,release,third,2,2,,4,18,1.44,35.6
+m5-third-several,M5 Ultra,release,third,2,2,,5,31,1.90,38.7
+m5-third-several,M5 Ultra,release,third,2,2,,6,7,3.00,42.3
+m5-third-several,M5 Ultra,release,third,2,2,,7,42,3.38,45.6
+m5-third-several,M5 Ultra,release,third,2,2,,8,34,5.41,49.7
+m5-third-several,M5 Ultra,release,third,2,3,,3,79,0.51,32.2
+m5-third-several,M5 Ultra,release,third,2,3,,4,49,1.22,35.2
+m5-third-several,M5 Ultra,release,third,2,3,,5,71,1.83,38.0
+m5-third-several,M5 Ultra,release,third,2,3,,6,37,2.54,41.6
+m5-third-several,M5 Ultra,release,third,2,3,,7,44,2.82,44.6
+m5-third-several,M5 Ultra,release,third,2,3,,8,5,5.40,49.2
+m5-third-several,M5 Ultra,release,third,2,4,,3,43,0.56,31.9
+m5-third-several,M5 Ultra,release,third,2,4,,4,60,1.38,35.0
+m5-third-several,M5 Ultra,release,third,2,4,,5,61,1.75,37.9
+m5-third-several,M5 Ultra,release,third,2,4,,6,21,2.90,40.8
+m5-third-several,M5 Ultra,release,third,2,4,,7,46,3.24,44.0
+m5-third-several,M5 Ultra,release,third,2,4,,8,8,4.38,48.6
+m5-third-several,M5 Ultra,release,third,2,5,,3,5,0.80,32.2
+m5-third-several,M5 Ultra,release,third,2,5,,4,14,1.57,35.0
+m5-third-several,M5 Ultra,release,third,2,5,,5,19,2.11,38.5
+m5-third-several,M5 Ultra,release,third,2,5,,6,8,3.38,41.4
+m5-third-several,M5 Ultra,release,third,2,5,,7,73,3.96,45.5
+m5-third-several,M5 Ultra,release,third,2,5,,8,140,5.64,49.8
+m5-third-several,M5 Ultra,release,third,2,6,,3,6,1.00,32.2
+m5-third-several,M5 Ultra,release,third,2,6,,4,5,0.80,34.8
+m5-third-several,M5 Ultra,release,third,2,6,,5,27,2.11,38.2
+m5-third-several,M5 Ultra,release,third,2,6,,6,9,3.22,40.9
+m5-third-several,M5 Ultra,release,third,2,6,,7,66,4.15,45.5
+m5-third-several,M5 Ultra,release,third,2,6,,8,152,5.80,49.8
+m5-third-several,M5 Ultra,release,third,2,7,,3,35,0.49,32.8
+m5-third-several,M5 Ultra,release,third,2,7,,4,41,1.37,35.9
+m5-third-several,M5 Ultra,release,third,2,7,,5,60,2.02,39.2
+m5-third-several,M5 Ultra,release,third,2,7,,6,20,3.15,42.3
+m5-third-several,M5 Ultra,release,third,2,7,,7,75,3.67,46.5
+m5-third-several,M5 Ultra,release,third,2,7,,8,58,5.19,51.3
+m5-third-several,M5 Ultra,release,third,2,8,,3,43,0.60,32.7
+m5-third-several,M5 Ultra,release,third,2,8,,4,44,1.18,36.2
+m5-third-several,M5 Ultra,release,third,2,8,,5,70,2.26,39.5
+m5-third-several,M5 Ultra,release,third,2,8,,6,20,2.40,43.8
+m5-third-several,M5 Ultra,release,third,2,8,,7,81,3.62,47.5
+m5-third-several,M5 Ultra,release,third,2,8,,8,45,5.56,53.0
+m5-third-several,M5 Ultra,release,third,2,9,,3,87,0.45,32.7
+m5-third-several,M5 Ultra,release,third,2,9,,4,76,1.24,36.1
+m5-third-several,M5 Ultra,release,third,2,9,,5,71,1.69,39.7
+m5-third-several,M5 Ultra,release,third,2,9,,6,19,2.68,43.5
+m5-third-several,M5 Ultra,release,third,2,9,,7,42,3.33,47.0
+m5-third-several,M5 Ultra,release,third,2,9,,8,16,4.75,52.0
+m5-third-several,M5 Ultra,release,third,2,10,,3,75,0.44,33.8
+m5-third-several,M5 Ultra,release,third,2,10,,4,58,1.17,37.7
+m5-third-several,M5 Ultra,release,third,2,10,,5,69,1.84,41.8
+m5-third-several,M5 Ultra,release,third,2,10,,6,19,2.89,45.5
+m5-third-several,M5 Ultra,release,third,2,10,,7,50,3.12,49.6
+m5-third-several,M5 Ultra,release,third,2,10,,8,5,4.20,54.9
+m5-third-several,M5 Ultra,release,third,2,11,,8,3,5.33,56.4
+m5-third-several,M5 Ultra,release,third,2,12,,3,2,0.50,33.9
+m5-third-several,M5 Ultra,release,third,2,12,,4,3,1.67,38.1
+m5-third-several,M5 Ultra,release,third,2,12,,5,6,2.67,41.5
+m5-third-several,M5 Ultra,release,third,2,12,,6,1,4.00,47.1
+m5-third-several,M5 Ultra,release,third,2,12,,7,26,4.35,50.6
+m5-third-several,M5 Ultra,release,third,2,12,,8,14,4.93,55.8
+m5-third-several,M5 Ultra,release,third,2,13,,7,6,3.83,48.8
+m5-third-several,M5 Ultra,release,third,2,13,,8,1,5.00,54.8
+m5-third-several,M5 Ultra,release,third,2,14,,8,2,6.00,57.4
+m5-third-several,M5 Ultra,release,third,3,1,,4,9,0.56,37.4
+m5-third-several,M5 Ultra,release,third,3,1,,5,27,1.30,41.0
+m5-third-several,M5 Ultra,release,third,3,1,,6,11,1.64,44.3
+m5-third-several,M5 Ultra,release,third,3,1,,7,54,3.11,48.5
+m5-third-several,M5 Ultra,release,third,3,1,,8,51,4.53,52.5
+m5-third-several,M5 Ultra,release,third,3,2,,4,20,0.65,39.3
+m5-third-several,M5 Ultra,release,third,3,2,,5,25,1.08,42.8
+m5-third-several,M5 Ultra,release,third,3,2,,6,16,2.06,46.6
+m5-third-several,M5 Ultra,release,third,3,2,,7,64,3.08,50.5
+m5-third-several,M5 Ultra,release,third,3,2,,8,70,4.60,54.3
+m5-third-several,M5 Ultra,release,third,3,3,,4,13,0.62,40.4
+m5-third-several,M5 Ultra,release,third,3,3,,5,31,1.35,44.2
+m5-third-several,M5 Ultra,release,third,3,3,,6,20,2.15,48.4
+m5-third-several,M5 Ultra,release,third,3,3,,7,116,2.91,52.0
+m5-third-several,M5 Ultra,release,third,3,3,,8,135,4.45,57.9
+m5-third-several,M5 Ultra,release,third,3,4,,4,12,0.58,40.4
+m5-third-several,M5 Ultra,release,third,3,4,,5,32,1.31,44.6
+m5-third-several,M5 Ultra,release,third,3,4,,6,29,2.21,48.4
+m5-third-several,M5 Ultra,release,third,3,4,,7,112,2.74,52.2
+m5-third-several,M5 Ultra,release,third,3,4,,8,92,4.23,57.9
+m5-third-several,M5 Ultra,release,third,3,5,,4,2,0.00,38.4
+m5-third-several,M5 Ultra,release,third,3,5,,5,3,1.67,42.5
+m5-third-several,M5 Ultra,release,third,3,5,,6,4,2.00,46.8
+m5-third-several,M5 Ultra,release,third,3,5,,7,30,3.20,50.9
+m5-third-several,M5 Ultra,release,third,3,5,,8,308,4.77,56.6
+m5-third-several,M5 Ultra,release,third,3,6,,4,3,0.33,40.2
+m5-third-several,M5 Ultra,release,third,3,6,,5,8,1.50,42.6
+m5-third-several,M5 Ultra,release,third,3,6,,6,1,3.00,43.9
+m5-third-several,M5 Ultra,release,third,3,6,,7,35,3.26,51.0
+m5-third-several,M5 Ultra,release,third,3,6,,8,292,4.78,57.4
+pair-third-questions,two M3 Ultra,release,third,1,1,cache-g,2,4,0.75,29.1
+pair-third-questions,two M3 Ultra,release,third,1,1,cache-g,3,11,0.82,32.3
+pair-third-questions,two M3 Ultra,release,third,1,1,cache-g,4,7,1.71,35.9
+pair-third-questions,two M3 Ultra,release,third,1,1,cache-g,5,15,2.47,39.9
+pair-third-questions,two M3 Ultra,release,third,1,1,cache-g,6,151,4.65,44.1
+pair-third-questions,two M3 Ultra,release,third,1,2,ferry-g,2,100,0.57,29.0
+pair-third-questions,two M3 Ultra,release,third,1,2,ferry-g,3,73,1.30,32.4
+pair-third-questions,two M3 Ultra,release,third,1,2,ferry-g,4,22,1.95,36.5
+pair-third-questions,two M3 Ultra,release,third,1,2,ferry-g,5,65,2.72,39.5
+pair-third-questions,two M3 Ultra,release,third,1,2,ferry-g,6,69,4.23,44.0
+pair-third-questions,two M3 Ultra,release,third,1,3,lighthouse-g,2,162,0.33,28.7
+pair-third-questions,two M3 Ultra,release,third,1,3,lighthouse-g,3,103,1.17,32.1
+pair-third-questions,two M3 Ultra,release,third,1,3,lighthouse-g,4,41,1.68,36.3
+pair-third-questions,two M3 Ultra,release,third,1,3,lighthouse-g,5,16,1.88,39.8
+pair-third-questions,two M3 Ultra,release,third,1,3,lighthouse-g,6,2,2.00,44.2
+pair-third-questions,two M3 Ultra,release,third,1,4,table-g,2,122,0.38,28.6
+pair-third-questions,two M3 Ultra,release,third,1,4,table-g,3,69,1.20,31.9
+pair-third-questions,two M3 Ultra,release,third,1,4,table-g,4,32,1.78,36.1
+pair-third-questions,two M3 Ultra,release,third,1,4,table-g,5,32,2.69,39.2
+pair-third-questions,two M3 Ultra,release,third,1,4,table-g,6,24,3.50,43.7
+pair-third-questions,two M3 Ultra,release,third,1,5,rename-g,5,4,3.00,38.8
+pair-third-questions,two M3 Ultra,release,third,1,5,rename-g,6,44,4.64,44.3
+pair-third-questions,two M3 Ultra,release,third,1,6,json-g,2,21,0.57,28.3
+pair-third-questions,two M3 Ultra,release,third,1,6,json-g,3,9,1.33,31.7
+pair-third-questions,two M3 Ultra,release,third,1,6,json-g,4,5,2.20,35.6
+pair-third-questions,two M3 Ultra,release,third,1,6,json-g,5,15,2.67,37.9
+pair-third-questions,two M3 Ultra,release,third,1,6,json-g,6,92,4.49,43.7
+pair-third-questions,two M3 Ultra,release,third,1,7,dutch-g,2,137,0.24,28.4
+pair-third-questions,two M3 Ultra,release,third,1,7,dutch-g,3,77,1.19,31.5
+pair-third-questions,two M3 Ultra,release,third,1,7,dutch-g,4,37,1.86,35.6
+pair-third-questions,two M3 Ultra,release,third,1,7,dutch-g,5,29,2.21,39.2
+pair-third-questions,two M3 Ultra,release,third,1,7,dutch-g,6,5,3.60,42.6
+pair-third-questions,two M3 Ultra,release,third,1,8,bug-g,2,51,0.47,28.9
+pair-third-questions,two M3 Ultra,release,third,1,8,bug-g,3,67,1.10,32.6
+pair-third-questions,two M3 Ultra,release,third,1,8,bug-g,4,36,1.78,36.8
+pair-third-questions,two M3 Ultra,release,third,1,8,bug-g,5,34,2.35,39.6
+pair-third-questions,two M3 Ultra,release,third,1,8,bug-g,6,82,4.27,44.5
+pair-third-questions,two M3 Ultra,release,third,1,9,coins-1,2,66,0.41,28.9
+pair-third-questions,two M3 Ultra,release,third,1,9,coins-1,3,94,1.17,32.3
+pair-third-questions,two M3 Ultra,release,third,1,9,coins-1,4,28,2.00,36.3
+pair-third-questions,two M3 Ultra,release,third,1,9,coins-1,5,60,2.68,39.3
+pair-third-questions,two M3 Ultra,release,third,1,9,coins-1,6,114,4.24,43.5
+pair-third-questions,two M3 Ultra,release,third,1,10,parser-2,2,4,0.25,28.8
+pair-third-questions,two M3 Ultra,release,third,1,10,parser-2,3,17,0.94,32.1
+pair-third-questions,two M3 Ultra,release,third,1,10,parser-2,4,7,2.57,37.0
+pair-third-questions,two M3 Ultra,release,third,1,10,parser-2,5,39,2.31,39.1
+pair-third-questions,two M3 Ultra,release,third,1,10,parser-2,6,236,4.51,44.3
+pair-third-questions,two M3 Ultra,release,third,1,11,market-3,2,116,0.50,28.5
+pair-third-questions,two M3 Ultra,release,third,1,11,market-3,3,65,1.22,31.7
+pair-third-questions,two M3 Ultra,release,third,1,11,market-3,4,18,2.00,35.9
+pair-third-questions,two M3 Ultra,release,third,1,11,market-3,5,2,1.50,38.9
+pair-third-questions,two M3 Ultra,release,third,1,12,schedule-4,2,197,0.45,28.9
+pair-third-questions,two M3 Ultra,release,third,1,12,schedule-4,3,242,1.17,32.6
+pair-third-questions,two M3 Ultra,release,third,1,12,schedule-4,4,86,1.80,36.7
+pair-third-questions,two M3 Ultra,release,third,1,12,schedule-4,5,76,2.57,40.0
+pair-third-questions,two M3 Ultra,release,third,1,12,schedule-4,6,32,4.34,44.0
+pair-third-questions,two M3 Ultra,release,third,1,13,packing-5,2,61,0.57,30.3
+pair-third-questions,two M3 Ultra,release,third,1,13,packing-5,3,72,1.32,33.8
+pair-third-questions,two M3 Ultra,release,third,1,13,packing-5,4,50,2.14,38.2
+pair-third-questions,two M3 Ultra,release,third,1,13,packing-5,5,53,2.38,41.4
+pair-third-questions,two M3 Ultra,release,third,1,13,packing-5,6,60,4.02,46.3
+pair-third-questions,two M3 Ultra,release,third,1,14,sql-6,2,35,0.31,28.9
+pair-third-questions,two M3 Ultra,release,third,1,14,sql-6,3,40,1.05,32.5
+pair-third-questions,two M3 Ultra,release,third,1,14,sql-6,4,20,1.85,36.6
+pair-third-questions,two M3 Ultra,release,third,1,14,sql-6,5,37,2.49,39.8
+pair-third-questions,two M3 Ultra,release,third,1,14,sql-6,6,161,4.15,44.7
+pair-third-questions,two M3 Ultra,release,third,1,15,essay-7,2,364,0.40,29.0
+pair-third-questions,two M3 Ultra,release,third,1,15,essay-7,3,255,1.05,32.7
+pair-third-questions,two M3 Ultra,release,third,1,15,essay-7,4,78,1.76,36.8
+pair-third-questions,two M3 Ultra,release,third,1,15,essay-7,5,42,2.55,40.2
+pair-third-questions,two M3 Ultra,release,third,1,15,essay-7,6,20,4.15,45.0
+pair-third-questions,two M3 Ultra,release,third,1,16,spanish-8,2,47,0.38,28.5
+pair-third-questions,two M3 Ultra,release,third,1,16,spanish-8,3,48,1.38,31.4
+pair-third-questions,two M3 Ultra,release,third,1,16,spanish-8,4,49,2.10,35.4
+pair-third-questions,two M3 Ultra,release,third,1,16,spanish-8,5,69,2.30,38.5
+pair-third-questions,two M3 Ultra,release,third,1,16,spanish-8,6,47,4.00,43.3
+pair-third-questions,two M3 Ultra,release,third,1,17,typescript-9,2,49,0.45,30.1
+pair-third-questions,two M3 Ultra,release,third,1,17,typescript-9,3,63,1.17,33.3
+pair-third-questions,two M3 Ultra,release,third,1,17,typescript-9,4,20,1.70,37.6
+pair-third-questions,two M3 Ultra,release,third,1,17,typescript-9,5,38,2.71,40.6
+pair-third-questions,two M3 Ultra,release,third,1,17,typescript-9,6,144,4.53,46.0
+pair-third-questions,two M3 Ultra,release,third,1,18,letter-10,2,54,0.57,28.7
+pair-third-questions,two M3 Ultra,release,third,1,18,letter-10,3,59,1.22,32.1
+pair-third-questions,two M3 Ultra,release,third,1,18,letter-10,4,18,2.22,36.1
+pair-third-questions,two M3 Ultra,release,third,1,18,letter-10,5,13,2.46,40.0
+pair-third-questions,two M3 Ultra,release,third,1,18,letter-10,6,11,4.09,43.6
+pair-third-questions,two M3 Ultra,release,third,1,19,primes-11,2,77,0.48,28.6
+pair-third-questions,two M3 Ultra,release,third,1,19,primes-11,3,90,1.23,32.0
+pair-third-questions,two M3 Ultra,release,third,1,19,primes-11,4,33,1.70,36.1
+pair-third-questions,two M3 Ultra,release,third,1,19,primes-11,5,48,2.77,39.3
+pair-third-questions,two M3 Ultra,release,third,1,19,primes-11,6,71,4.20,43.7
+pair-third-questions,two M3 Ultra,release,third,1,20,quiz-12,2,7,0.14,28.5
+pair-third-questions,two M3 Ultra,release,third,1,20,quiz-12,3,11,1.00,32.1
+pair-third-questions,two M3 Ultra,release,third,1,20,quiz-12,4,7,1.71,35.5
+pair-third-questions,two M3 Ultra,release,third,1,20,quiz-12,5,13,2.00,39.0
+pair-third-questions,two M3 Ultra,release,third,1,20,quiz-12,6,71,4.28,43.8
+pair-third-questions,two M3 Ultra,release,third,1,21,extend-13,5,1,4.00,38.7
+pair-third-questions,two M3 Ultra,release,third,1,21,extend-13,6,35,4.86,44.8
+pair-third-questions,two M3 Ultra,release,third,1,22,rust-14,2,16,0.38,28.7
+pair-third-questions,two M3 Ultra,release,third,1,22,rust-14,3,40,1.32,32.2
+pair-third-questions,two M3 Ultra,release,third,1,22,rust-14,4,21,1.43,36.4
+pair-third-questions,two M3 Ultra,release,third,1,22,rust-14,5,49,2.82,39.5
+pair-third-questions,two M3 Ultra,release,third,1,22,rust-14,6,131,4.37,44.0
+pair-third-questions,two M3 Ultra,release,third,1,23,weights-15,2,152,0.57,29.0
+pair-third-questions,two M3 Ultra,release,third,1,23,weights-15,3,170,1.02,32.5
+pair-third-questions,two M3 Ultra,release,third,1,23,weights-15,4,56,1.89,36.9
+pair-third-questions,two M3 Ultra,release,third,1,23,weights-15,5,117,2.70,39.9
+pair-third-questions,two M3 Ultra,release,third,1,23,weights-15,6,158,4.20,44.3
+pair-third-long,two M3 Ultra,release,third,1,1,report-300000-g,2,142,0.53,30.8
+pair-third-long,two M3 Ultra,release,third,1,1,report-300000-g,3,132,1.14,35.6
+pair-third-long,two M3 Ultra,release,third,1,1,report-300000-g,4,53,2.06,40.3
+pair-third-long,two M3 Ultra,release,third,1,1,report-300000-g,5,47,2.96,44.4
+pair-third-long,two M3 Ultra,release,third,1,1,report-300000-g,6,28,4.39,49.6
+pair-third-long,two M3 Ultra,release,third,1,2,report-300000-t,2,90,0.57,30.8
+pair-third-long,two M3 Ultra,release,third,1,2,report-300000-t,3,93,1.24,35.4
+pair-third-long,two M3 Ultra,release,third,1,2,report-300000-t,4,46,2.17,40.1
+pair-third-long,two M3 Ultra,release,third,1,2,report-300000-t,5,38,2.84,44.2
+pair-third-long,two M3 Ultra,release,third,1,2,report-300000-t,6,69,4.12,48.9
+pair-third-long,two M3 Ultra,release,third,1,1,report-1047300-g,2,165,0.63,33.0
+pair-third-long,two M3 Ultra,release,third,1,1,report-1047300-g,3,30,1.43,40.4
+pair-third-long,two M3 Ultra,release,third,1,1,report-1047300-g,4,84,2.33,44.7
+pair-third-long,two M3 Ultra,release,third,1,1,report-1047300-g,5,6,3.33,56.5
+pair-third-long,two M3 Ultra,release,third,1,1,report-1047300-g,6,34,4.47,58.4
+pair-third-long,two M3 Ultra,release,third,1,2,report-1047300-t,2,146,0.54,33.1
+pair-third-long,two M3 Ultra,release,third,1,2,report-1047300-t,3,50,1.64,40.3
+pair-third-long,two M3 Ultra,release,third,1,2,report-1047300-t,4,95,2.08,44.8
+pair-third-long,two M3 Ultra,release,third,1,2,report-1047300-t,5,10,3.50,56.4
+pair-third-long,two M3 Ultra,release,third,1,2,report-1047300-t,6,27,4.15,60.3
+pair-third-several,two M3 Ultra,release,third,2,1,,3,1,0.00,35.9
+pair-third-several,two M3 Ultra,release,third,2,1,,4,15,1.40,39.1
+pair-third-several,two M3 Ultra,release,third,2,1,,5,23,1.87,42.3
+pair-third-several,two M3 Ultra,release,third,2,1,,6,11,3.36,47.2
+pair-third-several,two M3 Ultra,release,third,2,1,,7,35,3.54,53.2
+pair-third-several,two M3 Ultra,release,third,2,1,,8,15,4.80,58.6
+pair-third-several,two M3 Ultra,release,third,2,2,,3,4,0.75,35.6
+pair-third-several,two M3 Ultra,release,third,2,2,,4,14,1.29,39.6
+pair-third-several,two M3 Ultra,release,third,2,2,,5,30,2.23,42.7
+pair-third-several,two M3 Ultra,release,third,2,2,,6,11,2.82,47.7
+pair-third-several,two M3 Ultra,release,third,2,2,,7,27,4.19,53.8
+pair-third-several,two M3 Ultra,release,third,2,2,,8,23,5.26,58.9
+pair-third-several,two M3 Ultra,release,third,2,3,,3,26,0.46,35.1
+pair-third-several,two M3 Ultra,release,third,2,3,,4,56,1.43,39.0
+pair-third-several,two M3 Ultra,release,third,2,3,,5,88,1.90,42.1
+pair-third-several,two M3 Ultra,release,third,2,3,,6,25,3.12,47.5
+pair-third-several,two M3 Ultra,release,third,2,3,,7,26,3.15,52.7
+pair-third-several,two M3 Ultra,release,third,2,3,,8,6,4.17,58.0
+pair-third-several,two M3 Ultra,release,third,2,4,,3,26,0.46,35.2
+pair-third-several,two M3 Ultra,release,third,2,4,,4,43,1.12,38.8
+pair-third-several,two M3 Ultra,release,third,2,4,,5,61,2.07,42.0
+pair-third-several,two M3 Ultra,release,third,2,4,,6,32,2.59,47.0
+pair-third-several,two M3 Ultra,release,third,2,4,,7,29,2.76,52.3
+pair-third-several,two M3 Ultra,release,third,2,4,,8,7,4.57,57.1
+pair-third-several,two M3 Ultra,release,third,2,5,,3,3,0.67,35.1
+pair-third-several,two M3 Ultra,release,third,2,5,,4,11,1.36,39.4
+pair-third-several,two M3 Ultra,release,third,2,5,,5,39,2.10,42.5
+pair-third-several,two M3 Ultra,release,third,2,5,,6,17,3.29,47.6
+pair-third-several,two M3 Ultra,release,third,2,5,,7,64,4.50,53.8
+pair-third-several,two M3 Ultra,release,third,2,5,,8,123,5.65,58.9
+pair-third-several,two M3 Ultra,release,third,2,6,,3,3,0.33,34.8
+pair-third-several,two M3 Ultra,release,third,2,6,,4,14,1.36,39.2
+pair-third-several,two M3 Ultra,release,third,2,6,,5,32,2.25,42.7
+pair-third-several,two M3 Ultra,release,third,2,6,,6,18,3.11,47.6
+pair-third-several,two M3 Ultra,release,third,2,6,,7,56,4.04,53.9
+pair-third-several,two M3 Ultra,release,third,2,6,,8,135,5.56,58.9
+pair-third-several,two M3 Ultra,release,third,2,7,,3,22,0.91,35.5
+pair-third-several,two M3 Ultra,release,third,2,7,,4,44,1.45,39.7
+pair-third-several,two M3 Ultra,release,third,2,7,,5,56,2.04,43.2
+pair-third-several,two M3 Ultra,release,third,2,7,,6,27,3.19,48.3
+pair-third-several,two M3 Ultra,release,third,2,7,,7,61,4.03,54.6
+pair-third-several,two M3 Ultra,release,third,2,7,,8,55,5.27,59.9
+pair-third-several,two M3 Ultra,release,third,2,8,,3,13,0.46,35.4
+pair-third-several,two M3 Ultra,release,third,2,8,,4,43,1.28,39.5
+pair-third-several,two M3 Ultra,release,third,2,8,,5,73,2.04,42.9
+pair-third-several,two M3 Ultra,release,third,2,8,,6,32,3.59,48.3
+pair-third-several,two M3 Ultra,release,third,2,8,,7,53,4.23,54.2
+pair-third-several,two M3 Ultra,release,third,2,8,,8,56,5.39,59.5
+pair-third-several,two M3 Ultra,release,third,2,9,,3,33,0.67,35.8
+pair-third-several,two M3 Ultra,release,third,2,9,,4,65,1.08,40.1
+pair-third-several,two M3 Ultra,release,third,2,9,,5,91,1.87,43.6
+pair-third-several,two M3 Ultra,release,third,2,9,,6,31,3.03,49.1
+pair-third-several,two M3 Ultra,release,third,2,9,,7,24,3.67,55.2
+pair-third-several,two M3 Ultra,release,third,2,9,,8,4,5.00,61.2
+pair-third-several,two M3 Ultra,release,third,2,10,,3,14,0.50,35.8
+pair-third-several,two M3 Ultra,release,third,2,10,,4,41,1.17,40.0
+pair-third-several,two M3 Ultra,release,third,2,10,,5,29,1.83,44.1
+pair-third-several,two M3 Ultra,release,third,2,10,,6,4,3.25,49.5
+pair-third-several,two M3 Ultra,release,third,2,10,,7,1,5.00,55.6
+pair-third-several,two M3 Ultra,release,third,2,11,,3,2,0.50,41.0
+pair-third-several,two M3 Ultra,release,third,2,11,,4,6,1.00,40.3
+pair-third-several,two M3 Ultra,release,third,2,11,,5,25,1.88,43.7
+pair-third-several,two M3 Ultra,release,third,2,11,,6,10,3.20,49.6
+pair-third-several,two M3 Ultra,release,third,2,11,,7,12,3.92,55.3
+pair-third-several,two M3 Ultra,release,third,2,11,,8,18,5.17,60.8
+pair-third-several,two M3 Ultra,release,third,2,12,,3,2,0.50,36.8
+pair-third-several,two M3 Ultra,release,third,2,12,,4,8,1.12,40.4
+pair-third-several,two M3 Ultra,release,third,2,12,,5,14,2.21,44.9
+pair-third-several,two M3 Ultra,release,third,2,12,,6,10,3.00,49.4
+pair-third-several,two M3 Ultra,release,third,2,12,,7,17,4.35,56.4
+pair-third-several,two M3 Ultra,release,third,2,12,,8,20,5.15,62.2
+pair-third-several,two M3 Ultra,release,third,2,13,,3,3,0.67,35.3
+pair-third-several,two M3 Ultra,release,third,2,13,,4,4,1.75,40.1
+pair-third-several,two M3 Ultra,release,third,2,13,,5,15,1.87,43.3
+pair-third-several,two M3 Ultra,release,third,2,13,,6,8,3.00,49.1
+pair-third-several,two M3 Ultra,release,third,2,13,,7,17,4.41,55.4
+pair-third-several,two M3 Ultra,release,third,2,13,,8,26,5.42,61.8
+pair-third-several,two M3 Ultra,release,third,2,14,,5,1,3.00,50.8
+pair-third-several,two M3 Ultra,release,third,2,14,,7,3,4.67,56.0
+pair-third-several,two M3 Ultra,release,third,2,14,,8,7,4.71,60.9
+pair-third-several,two M3 Ultra,release,third,2,15,,5,3,2.33,43.4
+pair-third-several,two M3 Ultra,release,third,2,15,,7,9,4.33,54.8
+pair-third-several,two M3 Ultra,release,third,2,15,,8,11,5.73,59.9
+pair-third-several,two M3 Ultra,release,third,3,1,,4,4,0.25,43.1
+pair-third-several,two M3 Ultra,release,third,3,1,,5,8,1.88,45.6
+pair-third-several,two M3 Ultra,release,third,3,1,,6,1,2.00,52.0
+pair-third-several,two M3 Ultra,release,third,3,1,,7,9,2.33,56.9
+pair-third-several,two M3 Ultra,release,third,3,1,,8,30,4.00,62.7
+pair-third-several,two M3 Ultra,release,third,3,2,,5,3,1.33,48.2
+pair-third-several,two M3 Ultra,release,third,3,2,,6,1,2.00,66.9
+pair-third-several,two M3 Ultra,release,third,3,2,,7,1,4.00,64.0
+pair-third-several,two M3 Ultra,release,third,3,2,,8,1,5.00,66.9
+pair-third-several,two M3 Ultra,release,third,3,3,,4,1,0.00,42.8
+pair-third-several,two M3 Ultra,release,third,3,3,,5,2,2.00,50.7
+pair-third-several,two M3 Ultra,release,third,3,3,,6,1,3.00,51.8
+pair-third-several,two M3 Ultra,release,third,3,3,,7,1,2.00,56.0
+pair-third-several,two M3 Ultra,release,third,3,3,,8,1,4.00,63.4
+pair-third-several,two M3 Ultra,release,third,3,4,,6,5,3.00,53.7
+pair-third-several,two M3 Ultra,release,third,3,4,,7,2,3.00,65.2
+pair-third-several,two M3 Ultra,release,third,3,4,,8,8,4.50,63.2
+pair-third-several,two M3 Ultra,release,third,3,5,,4,1,1.00,43.0
+pair-third-several,two M3 Ultra,release,third,3,5,,5,15,1.20,47.1
+pair-third-several,two M3 Ultra,release,third,3,5,,6,17,2.35,51.3
+pair-third-several,two M3 Ultra,release,third,3,5,,7,22,2.41,57.6
+pair-third-several,two M3 Ultra,release,third,3,5,,8,54,4.31,62.6
+pair-third-several,two M3 Ultra,release,third,3,6,,4,3,0.33,47.3
+pair-third-several,two M3 Ultra,release,third,3,6,,8,3,4.00,62.9
+pair-third-several,two M3 Ultra,release,third,3,7,,4,1,0.00,42.8
+pair-third-several,two M3 Ultra,release,third,3,7,,5,2,1.00,46.8
+pair-third-several,two M3 Ultra,release,third,3,7,,6,1,3.00,61.6
+pair-third-several,two M3 Ultra,release,third,3,7,,8,2,4.50,63.0
+pair-third-several,two M3 Ultra,release,third,3,8,,5,17,1.41,46.9
+pair-third-several,two M3 Ultra,release,third,3,8,,6,9,2.44,52.9
+pair-third-several,two M3 Ultra,release,third,3,8,,7,19,2.84,58.2
+pair-third-several,two M3 Ultra,release,third,3,8,,8,16,4.69,63.7
+pair-third-several,two M3 Ultra,release,third,3,9,,4,1,0.00,44.6
+pair-third-several,two M3 Ultra,release,third,3,9,,5,5,1.20,47.1
+pair-third-several,two M3 Ultra,release,third,3,9,,6,1,2.00,51.8
+pair-third-several,two M3 Ultra,release,third,3,9,,7,2,3.50,57.0
+pair-third-several,two M3 Ultra,release,third,3,9,,8,12,4.08,63.4
+pair-third-several,two M3 Ultra,release,third,3,10,,6,3,2.67,51.6
+pair-third-several,two M3 Ultra,release,third,3,10,,7,1,3.00,66.6
+pair-third-several,two M3 Ultra,release,third,3,10,,8,2,3.00,64.3
+pair-third-several,two M3 Ultra,release,third,3,11,,5,2,1.50,55.4
+pair-third-several,two M3 Ultra,release,third,3,11,,6,1,3.00,53.3
+pair-third-several,two M3 Ultra,release,third,3,11,,7,2,2.00,59.4
+pair-third-several,two M3 Ultra,release,third,3,11,,8,1,4.00,65.2
+pair-third-several,two M3 Ultra,release,third,3,12,,5,2,0.50,46.5
+pair-third-several,two M3 Ultra,release,third,3,12,,7,7,3.14,59.2
+pair-third-several,two M3 Ultra,release,third,3,12,,8,37,4.62,66.3
+pair-third-several,two M3 Ultra,release,third,3,13,,4,1,0.00,44.0
+pair-third-several,two M3 Ultra,release,third,3,13,,5,21,1.52,47.1
+pair-third-several,two M3 Ultra,release,third,3,13,,6,16,2.19,52.0
+pair-third-several,two M3 Ultra,release,third,3,13,,7,25,3.00,58.5
+pair-third-several,two M3 Ultra,release,third,3,13,,8,34,4.26,63.5
+pair-third-several,two M3 Ultra,release,third,3,14,,6,2,2.00,57.3
+pair-third-several,two M3 Ultra,release,third,3,14,,7,3,2.33,57.8
+pair-third-several,two M3 Ultra,release,third,3,14,,8,1,4.00,63.4
+pair-third-several,two M3 Ultra,release,third,3,15,,5,7,1.43,46.6
+pair-third-several,two M3 Ultra,release,third,3,15,,6,6,2.33,52.6
+pair-third-several,two M3 Ultra,release,third,3,15,,7,9,3.67,57.8
+pair-third-several,two M3 Ultra,release,third,3,15,,8,40,3.85,63.8
+pair-third-several,two M3 Ultra,release,third,3,16,,5,1,1.00,48.6
+pair-third-several,two M3 Ultra,release,third,3,16,,6,1,3.00,52.8
+pair-third-several,two M3 Ultra,release,third,3,16,,7,1,2.00,56.9
+pair-third-several,two M3 Ultra,release,third,3,16,,8,3,4.00,68.9
+pair-third-several,two M3 Ultra,release,third,3,17,,4,1,1.00,43.7
+pair-third-several,two M3 Ultra,release,third,3,17,,5,8,1.88,46.7
+pair-third-several,two M3 Ultra,release,third,3,17,,6,3,2.67,52.7
+pair-third-several,two M3 Ultra,release,third,3,17,,7,17,3.41,58.4
+pair-third-several,two M3 Ultra,release,third,3,17,,8,302,4.74,63.2
+pair-third-several,two M3 Ultra,release,third,3,18,,4,1,1.00,39.9
+pair-third-several,two M3 Ultra,release,third,3,18,,5,7,1.71,46.5
+pair-third-several,two M3 Ultra,release,third,3,18,,6,5,2.40,51.1
+pair-third-several,two M3 Ultra,release,third,3,18,,7,11,3.27,57.2
+pair-third-several,two M3 Ultra,release,third,3,18,,8,305,4.80,62.4

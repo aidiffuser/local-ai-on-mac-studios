@@ -1,0 +1,28 @@
+run,machine,build,version,how,kind,question,drawn,chats_at_once,prompt_tokens,tokens,ended,tok_s,longest_wait_s,same_words_as_alone,hash
+m5-third-derisked,M5 Ultra,DERISKED,third,beside others,code,parser-2,sampled,2,36,1500,length,80.70,0.174,yes,b259dfe26d74dbd6a630
+m5-third-derisked,M5 Ultra,DERISKED,third,beside others,thinking,coins-1,sampled,2,59,1200,length,58.31,0.239,yes,13ada563030891dd0e3a
+m5-third-derisked,M5 Ultra,DERISKED,third,beside others,code,typescript-9,sampled,2,30,1200,length,93.68,0.122,yes,6561529ef3a127499366
+m5-third-derisked,M5 Ultra,DERISKED,third,beside others,stories,market-3,sampled,2,22,474,stop,42.43,0.071,yes,de24938b091ed88a3ee3
+m5-third-derisked,M5 Ultra,DERISKED,third,beside others,code,cache-g,greedy,4,37,897,stop,46.95,0.182,yes,41da71f620543f91e3dc
+m5-third-derisked,M5 Ultra,DERISKED,third,beside others,thinking,essay-7,sampled,4,51,1397,stop,38.88,0.184,yes,6c48b59a84c987dcb3e9
+m5-third-derisked,M5 Ultra,DERISKED,third,beside others,lists,packing-5,sampled,4,32,900,length,36.24,0.116,yes,d13c10c72155100ae3d7
+m5-third-derisked,M5 Ultra,DERISKED,third,beside others,languages,spanish-8,sampled,4,23,800,length,35.60,0.076,yes,e3a3cc49a99b0b0fc2dd
+pair-second-questions,two M3 Ultra,release,second,beside others,code,parser-2,sampled,2,36,1500,length,44.53,0.333,yes,199367e1065673fde088
+pair-second-questions,two M3 Ultra,release,second,beside others,thinking,coins-1,sampled,2,59,1200,length,39.25,0.329,yes,67bd238693770867f34d
+pair-second-questions,two M3 Ultra,release,second,beside others,code,typescript-9,sampled,2,30,1200,length,63.34,0.402,yes,89f41f2f3fbc50e34194
+pair-second-questions,two M3 Ultra,release,second,beside others,stories,market-3,sampled,2,22,377,stop,39.27,0.440,yes,031f4109e79babeaf8af
+pair-second-questions,two M3 Ultra,release,second,beside others,code,cache-g,greedy,4,37,951,stop,33.27,0.324,yes,b9ae2d66a50c7be2a064
+pair-second-questions,two M3 Ultra,release,second,beside others,thinking,essay-7,sampled,4,51,1500,length,36.24,0.325,yes,982586527b24fd8973f8
+pair-second-questions,two M3 Ultra,release,second,beside others,lists,packing-5,sampled,4,32,900,length,29.44,0.337,yes,a7a72859c62081d90366
+pair-second-questions,two M3 Ultra,release,second,beside others,languages,spanish-8,sampled,4,23,800,length,29.06,0.342,yes,a571f124e0c29b11a3c9
+pair-second-questions,two M3 Ultra,release,second,after a hang-up,code,rust-14,sampled,1,31,1060,stop,37.56,0.345,yes,e662434d2f7b8974d551
+pair-second-questions,two M3 Ultra,release,second,after a hang-up,stories,letter-10,sampled,1,29,381,stop,36.46,0.405,yes,52ca9cac68795eedc2ee
+pair-second-questions,two M3 Ultra,release,second,after a hang-up,thinking,coins-1,sampled,1,59,1200,length,83.92,0.060,yes,67bd238693770867f34d
+pair-third-derisked,two M3 Ultra,DERISKED,third,beside others,code,parser-2,sampled,2,36,1500,length,63.08,0.372,yes,4682e3d0182361b1b8b3
+pair-third-derisked,two M3 Ultra,DERISKED,third,beside others,thinking,coins-1,sampled,2,59,1200,length,51.27,0.377,yes,84739a3a8832632fe031
+pair-third-derisked,two M3 Ultra,DERISKED,third,beside others,code,typescript-9,sampled,2,30,1063,stop,76.61,0.304,yes,a8d3d3a9f5582ab47c62
+pair-third-derisked,two M3 Ultra,DERISKED,third,beside others,stories,market-3,sampled,2,22,463,stop,38.48,0.083,yes,8f5c8fed7c642360b39d
+pair-third-derisked,two M3 Ultra,DERISKED,third,beside others,code,cache-g,greedy,4,37,897,stop,37.60,0.214,yes,8f0b7cdc1e58a8d4013b
+pair-third-derisked,two M3 Ultra,DERISKED,third,beside others,thinking,essay-7,sampled,4,51,1500,length,38.02,0.311,yes,d4e1c2c73d2127ee7a76
+pair-third-derisked,two M3 Ultra,DERISKED,third,beside others,lists,packing-5,sampled,4,32,862,stop,29.73,0.316,yes,21a6054a862c1f45fcb1
+pair-third-derisked,two M3 Ultra,DERISKED,third,beside others,languages,spanish-8,sampled,4,23,791,stop,29.68,0.323,yes,c91004792822821bd5fc
