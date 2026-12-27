@@ -1,0 +1,72 @@
+Local AI on Mac Studios
+Copyright 2026 aidiffuser
+
+Licensed under the Apache License, Version 2.0. The text is in LICENSE.
+
+
+1. Code in this repository that is adapted from the work of others
+
+MLX, https://github.com/ml-explore/mlx
+Copyright © 2023 Apple Inc., MIT License (its text is at the end of this file)
+
+  - findings/deepseek-v41-drafting/code/rows.metal, and the same block in that
+    finding's README.md: MLX's kernel for one row (fp_qmv_fast in
+    mlx/backend/metal/kernels/fp_quantized.h), written out for several rows.
+    oMLX had such a kernel before we did:
+    omlx/patches/deepseek_v4/verify_qmv.py.
+  - draft() in findings/deepseek-v41-drafting/code/dice.py follows the way
+    mx.random.categorical draws one row.
+
+
+2. What the findings build on, without a copy of it in this repository
+
+exo, https://github.com/exo-explore/exo
+Copyright 2025 Exo Technologies Ltd, Apache License 2.0
+  Our version of it runs the models.
+
+oMLX, https://github.com/jundot/omlx
+Copyright 2025 oMLX contributors, Apache License 2.0
+  Our GPU code for GLM-5.2 and DeepSeek-V4-Flash, and our drafter for
+  DeepSeek-V4-Flash, are adapted from it.
+oMLX's folder for DeepSeek-V4.1 (omlx/patches/deepseek_v41)
+Copyright (c) 2023 DeepSeek, MIT License
+  Our writing step and our drafter for DeepSeek-V4.1 are adapted from it.
+
+mlx-lm, https://github.com/ml-explore/mlx-lm
+Copyright © 2023 Apple Inc., MIT License
+  Model code of the older findings, and the loop that writes token by token.
+
+mlx-vlm, https://github.com/Neywa-Labs/mlx-vlm
+Copyright © 2025 Prince Canuma, MIT License
+  Model code of DeepSeek-V4.1.
+
+TensorFold, https://github.com/ashhart/TensorFold
+Copyright 2026 TensorFold contributors, Apache License 2.0
+mlx-serve, https://github.com/ddalcu/mlx-serve
+Copyright (c) 2026 David Dalcu, MIT License
+  We read how they draft before we built our own.
+
+The models belong to their makers and are not part of this repository.
+
+
+MIT License (MLX)
+
+Copyright © 2023 Apple Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
