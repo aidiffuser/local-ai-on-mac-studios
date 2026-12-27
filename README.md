@@ -1,12 +1,12 @@
 # Local AI on Mac Studios
 
-[Technical writeup and measurements](https://gist.github.com/aidiffuser/67c7658511a6b9d641e374058ab7522f)
-
 Notes on making big LLMs fast on Mac Studios at home: what worked, what did not, how much it brought, and how to build it.
 
 There are six findings so far. The newest is right below, and [the index of all six](#personal-findings-index) is further down.
 
 ## Newest: the same words, 1.7 times as fast
+
+[Technical writeup and measurements](https://gist.github.com/aidiffuser/67c7658511a6b9d641e374058ab7522f)
 
 DeepSeek-V4.1-Flash-1214, a large open model, wrote about 50 tokens a second on our Macs. Now it writes **89 on one M5 Ultra** and **82 on two M3 Ultra**, and every answer is word for word the one it would have written before.
 
