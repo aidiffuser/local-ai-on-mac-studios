@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Every kind of text comes faster. No word changes.</title>
+<rect x="0.5" y="0.5" width="559" height="459" rx="8" fill="#0d1117" stroke="#3d444d"/>
+<text x="20.0" y="36.0" font-size="18" font-weight="600" fill="#f0f6fc">Every kind of text comes faster. No word changes.</text>
+<text x="20.0" y="59.0" font-size="15" font-weight="400" fill="#9198a1">DeepSeek-V4.1-Flash-1214, tokens a second, one chat at a time</text>
+<rect x="20" y="77" width="12" height="12" rx="2" fill="#565f69"/><text x="38.0" y="88.0" font-size="15" font-weight="400" fill="#9198a1">without drafts: 48 to 51 on both, whatever the text</text>
+
+<rect x="20" y="102" width="12" height="12" rx="2" fill="#338ced"/><text x="38.0" y="113.0" font-size="15" font-weight="400" fill="#9198a1">with drafts, one M5 Ultra</text>
+<rect x="280" y="102" width="12" height="12" rx="2" fill="#e76624"/><text x="298.0" y="113.0" font-size="15" font-weight="400" fill="#9198a1">with drafts, two M3 Ultra</text>
+<text x="20.0" y="158.5" font-size="16" font-weight="600" fill="#f0f6fc">All 24 questions</text>
+<rect x="184" y="138" width="115.0" height="14" fill="#565f69"/><path d="M301.0 138H383.4a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H301.0z" fill="#338ced"/><text x="393.4" y="150.5" font-size="15" font-weight="400" fill="#f0f6fc">89</text>
+<rect x="184" y="154" width="109.3" height="14" fill="#565f69"/><path d="M295.3 154H367.0a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H295.3z" fill="#e76624"/><text x="377.0" y="166.5" font-size="15" font-weight="400" fill="#f0f6fc">82</text>
+<path d="M20 179.5H540" stroke="#3d444d"/>
+<text x="20.0" y="212.5" font-size="16" font-weight="400" fill="#f0f6fc">Small edits to a file</text>
+<rect x="184" y="192" width="116.6" height="14" fill="#565f69"/><path d="M302.6 192H500.0a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H302.6z" fill="#338ced"/><text x="510.0" y="204.5" font-size="15" font-weight="400" fill="#f0f6fc">140</text>
+<rect x="184" y="208" width="111.1" height="14" fill="#565f69"/><path d="M297.1 208H471.2a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H297.1z" fill="#e76624"/><text x="481.2" y="220.5" font-size="15" font-weight="400" fill="#f0f6fc">127</text>
+<text x="20.0" y="256.5" font-size="16" font-weight="400" fill="#f0f6fc">New code</text>
+<rect x="184" y="236" width="115.0" height="14" fill="#565f69"/><path d="M301.0 236H444.5a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H301.0z" fill="#338ced"/><text x="454.5" y="248.5" font-size="15" font-weight="400" fill="#f0f6fc">116</text>
+<rect x="184" y="252" width="109.1" height="14" fill="#565f69"/><path d="M295.1 252H415.0a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H295.1z" fill="#e76624"/><text x="425.0" y="264.5" font-size="15" font-weight="400" fill="#f0f6fc">103</text>
+<text x="20.0" y="300.5" font-size="16" font-weight="400" fill="#f0f6fc">Lists and tables</text>
+<rect x="184" y="280" width="114.8" height="14" fill="#565f69"/><path d="M300.8 280H378.2a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H300.8z" fill="#338ced"/><text x="388.2" y="292.5" font-size="15" font-weight="400" fill="#f0f6fc">87</text>
+<rect x="184" y="296" width="109.4" height="14" fill="#565f69"/><path d="M295.4 296H359.6a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H295.4z" fill="#e76624"/><text x="369.6" y="308.5" font-size="15" font-weight="400" fill="#f0f6fc">78</text>
+<text x="20.0" y="344.5" font-size="16" font-weight="400" fill="#f0f6fc">Dutch and Spanish</text>
+<rect x="184" y="324" width="115.5" height="14" fill="#565f69"/><path d="M301.5 324H369.0a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H301.5z" fill="#338ced"/><text x="379.0" y="336.5" font-size="15" font-weight="400" fill="#f0f6fc">83</text>
+<rect x="184" y="340" width="109.8" height="14" fill="#565f69"/><path d="M295.8 340H345.6a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H295.8z" fill="#e76624"/><text x="355.6" y="352.5" font-size="15" font-weight="400" fill="#f0f6fc">72</text>
+<text x="20.0" y="388.5" font-size="16" font-weight="400" fill="#f0f6fc">Thinking</text>
+<rect x="184" y="368" width="114.8" height="14" fill="#565f69"/><path d="M300.8 368H364.4a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H300.8z" fill="#338ced"/><text x="374.4" y="380.5" font-size="15" font-weight="400" fill="#f0f6fc">81</text>
+<rect x="184" y="384" width="109.1" height="14" fill="#565f69"/><path d="M295.1 384H353.9a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H295.1z" fill="#e76624"/><text x="363.9" y="396.5" font-size="15" font-weight="400" fill="#f0f6fc">76</text>
+<text x="20.0" y="432.5" font-size="16" font-weight="400" fill="#f0f6fc">Stories and letters</text>
+<rect x="184" y="412" width="115.6" height="14" fill="#565f69"/><path d="M301.6 412H333.3a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H301.6z" fill="#338ced"/><text x="343.3" y="424.5" font-size="15" font-weight="400" fill="#f0f6fc">67</text>
+<rect x="184" y="428" width="110.8" height="14" fill="#565f69"/><path d="M296.8 428H317.5a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H296.8z" fill="#e76624"/><text x="327.5" y="440.5" font-size="15" font-weight="400" fill="#f0f6fc">60</text>
+</svg>

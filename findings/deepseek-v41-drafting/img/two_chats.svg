@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" width="560" height="620" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Two chats at once: the easier one gains more.</title>
+<rect x="0.5" y="0.5" width="559" height="619" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="20.0" y="36.0" font-size="18" font-weight="600" fill="#1f2328">Two chats at once: the easier one gains more.</text>
+<text x="20.0" y="59.0" font-size="15" font-weight="400" fill="#59636e">DeepSeek-V4.1-Flash-1214, tokens a second, for each of the two</text>
+<rect x="20" y="77" width="12" height="12" rx="2" fill="#a8b1bb"/><text x="38.0" y="88.0" font-size="15" font-weight="400" fill="#59636e">without drafts: 40 to 41 each</text>
+<rect x="280" y="77" width="12" height="12" rx="2" fill="none" stroke="#a8b1bb"/><text x="298.0" y="88.0" font-size="15" font-weight="400" fill="#59636e">what one of them loses</text>
+<rect x="20" y="102" width="12" height="12" rx="2" fill="#257de0"/><text x="38.0" y="113.0" font-size="15" font-weight="400" fill="#59636e">with drafts, one M5 Ultra</text>
+<rect x="280" y="102" width="12" height="12" rx="2" fill="#f47230"/><text x="298.0" y="113.0" font-size="15" font-weight="400" fill="#59636e">with drafts, two M3 Ultra</text>
+<text x="20.0" y="149.0" font-size="16" font-weight="600" fill="#1f2328">Two that think</text>
+<text x="20.0" y="182.5" font-size="16" font-weight="400" fill="#1f2328">nine coins</text>
+<rect x="184" y="162" width="177.3" height="14" fill="#a8b1bb"/><path d="M363.3 162H394.3a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H363.3z" fill="#257de0"/><text x="404.3" y="174.5" font-size="15" font-weight="400" fill="#1f2328">48</text>
+<rect x="184" y="178" width="176.2" height="14" fill="#a8b1bb"/><path d="M362.2 178H365.9a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H362.2z" fill="#f47230"/><text x="375.9" y="190.5" font-size="15" font-weight="400" fill="#1f2328">42</text>
+<text x="20.0" y="226.5" font-size="16" font-weight="400" fill="#1f2328">train times</text>
+<rect x="184" y="206" width="178.8" height="14" fill="#a8b1bb"/><path d="M364.8 206H465.4a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H364.8z" fill="#257de0"/><text x="475.4" y="218.5" font-size="15" font-weight="400" fill="#1f2328">64</text>
+<rect x="184" y="222" width="177.9" height="14" fill="#a8b1bb"/><path d="M363.9 222H440.4a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H363.9z" fill="#f47230"/><text x="450.4" y="234.5" font-size="15" font-weight="400" fill="#1f2328">59</text>
+<path d="M20 247.5H540" stroke="#d1d9e0"/>
+<text x="20.0" y="271.0" font-size="16" font-weight="600" fill="#1f2328">One tells, one explains</text>
+<text x="20.0" y="304.5" font-size="16" font-weight="400" fill="#1f2328">a harbour town</text>
+<rect x="184" y="284" width="179.3" height="14" fill="#a8b1bb"/><path d="M365.3 284H393.5a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H365.3z" fill="#257de0"/><text x="403.5" y="296.5" font-size="15" font-weight="400" fill="#1f2328">48</text>
+<rect x="184" y="300" width="177.3" height="14" fill="#a8b1bb"/><path d="M363.3 300H371.1a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H363.3z" fill="#f47230"/><text x="381.1" y="312.5" font-size="15" font-weight="400" fill="#1f2328">43</text>
+<text x="20.0" y="348.5" font-size="16" font-weight="400" fill="#1f2328">why bread rises</text>
+<rect x="184" y="328" width="178.9" height="14" fill="#a8b1bb"/><path d="M364.9 328H404.4a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H364.9z" fill="#257de0"/><text x="414.4" y="340.5" font-size="15" font-weight="400" fill="#1f2328">51</text>
+<rect x="184" y="344" width="176.9" height="14" fill="#a8b1bb"/><path d="M362.9 344H384.7a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H362.9z" fill="#f47230"/><text x="394.7" y="356.5" font-size="15" font-weight="400" fill="#1f2328">46</text>
+<path d="M20 369.5H540" stroke="#d1d9e0"/>
+<text x="20.0" y="393.0" font-size="16" font-weight="600" fill="#1f2328">Two that write code</text>
+<text x="20.0" y="426.5" font-size="16" font-weight="400" fill="#1f2328">Python</text>
+<rect x="184" y="406" width="177.7" height="14" fill="#a8b1bb"/><path d="M363.7 406H478.0a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H363.7z" fill="#257de0"/><text x="488.0" y="418.5" font-size="15" font-weight="400" fill="#1f2328">67</text>
+<rect x="184" y="422" width="175.2" height="14" fill="#a8b1bb"/><path d="M361.2 422H414.2a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H361.2z" fill="#f47230"/><text x="424.2" y="434.5" font-size="15" font-weight="400" fill="#1f2328">53</text>
+<text x="20.0" y="470.5" font-size="16" font-weight="400" fill="#1f2328">TypeScript</text>
+<rect x="184" y="450" width="177.7" height="14" fill="#a8b1bb"/><path d="M363.7 450H500.0a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H363.7z" fill="#257de0"/><text x="510.0" y="462.5" font-size="15" font-weight="400" fill="#1f2328">72</text>
+<rect x="184" y="466" width="175.0" height="14" fill="#a8b1bb"/><path d="M361.0 466H457.3a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H361.0z" fill="#f47230"/><text x="467.3" y="478.5" font-size="15" font-weight="400" fill="#1f2328">63</text>
+<path d="M20 491.5H540" stroke="#d1d9e0"/>
+<text x="20.0" y="515.0" font-size="16" font-weight="600" fill="#1f2328">One writes code, one thinks</text>
+<text x="20.0" y="548.5" font-size="16" font-weight="400" fill="#1f2328">Python</text>
+<rect x="184" y="528" width="176.4" height="14" fill="#a8b1bb"/><path d="M362.4 528H491.2a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H362.4z" fill="#257de0"/><text x="501.2" y="540.5" font-size="15" font-weight="400" fill="#1f2328">70</text>
+<rect x="184" y="544" width="174.5" height="14" fill="#a8b1bb"/><path d="M360.5 544H474.2a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H360.5z" fill="#f47230"/><text x="484.2" y="556.5" font-size="15" font-weight="400" fill="#1f2328">66</text>
+<text x="20.0" y="592.5" font-size="16" font-weight="400" fill="#1f2328">a village school</text>
+<rect x="184" y="572" width="176.4" height="14" fill="#a8b1bb"/><path d="M362.4 572H362.4a1.9 1.9 0 0 1 1.9 1.9v10.2a1.9 1.9 0 0 1 -1.9 1.9H362.4z" fill="#257de0"/><text x="370.3" y="584.5" font-size="15" font-weight="400" fill="#1f2328">41</text>
+<rect x="184" y="588" width="159.8" height="14" fill="#a8b1bb"/><path d="M345.8 588H355.3a4.0 4.0 0 0 1 4.0 4.0v6.0a4.0 4.0 0 0 1 -4.0 4.0H345.8z" fill="none" stroke="#a8b1bb"/><text x="365.3" y="600.5" font-size="15" font-weight="400" fill="#1f2328">36</text>
+</svg>
